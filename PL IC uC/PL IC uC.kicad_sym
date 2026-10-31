@@ -3039,7 +3039,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Package QFN:RP2350B_QFN-80_EP_10.573x10.573_Pitch0.4mm"
+		(property "Footprint" "PL Package QFN:QFN-80-1EP_10x10mm_P0.4mm"
 			(at -6.35 45.72 0)
 			(show_name no)
 			(do_not_autoplace no)

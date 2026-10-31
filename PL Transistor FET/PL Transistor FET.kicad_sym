@@ -2431,7 +2431,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package Power SMD:INF-PG-PG-TSDSON-8-33-V"
+		(property "Footprint" "PL Package Power SMD:PG-TSDSON-8_3.3x3.3mm"
 			(at 5.08 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3438,7 +3438,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package Power SMD:TRANS_NVTFS5116PLTAG"
+		(property "Footprint" "PL Package Power SMD:WDFN-8-1EP_3.3x3.3mm_u8FL"
 			(at 5.08 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4639,7 +4639,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package Power SMD:PDFN-8L(3.3x3.3)"
+		(property "Footprint" "PL Package Power SMD:PDFN-8-1EP_3.3x3.3mm"
 			(at 5.08 2.54 0)
 			(show_name no)
 			(do_not_autoplace no)

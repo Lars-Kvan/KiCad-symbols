@@ -34,7 +34,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package TO SMD:NTT2023N065M3S"
+		(property "Footprint" "PL Package TO SMD:T2PAK_10x11.8mm"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)

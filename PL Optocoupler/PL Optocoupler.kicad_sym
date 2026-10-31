@@ -27,7 +27,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL Package SOIC:SOIC254P1016X460-16N"
+		(property "Footprint" "PL Package SOIC:SMD-16_7.5x10.16mm_P2.54mm"
 			(at 0 0 0)
 			(effects
 				(font

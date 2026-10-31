@@ -27,7 +27,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL Package QFN:WQFN-HR18_RYK_TEX"
+		(property "Footprint" "PL Package QFN:WQFN-HR-18_2.5x3mm"
 			(at -4.572 48.514 0)
 			(effects
 				(font

@@ -33,7 +33,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL Package SOIC:SOP65P490X110-9N"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-8-1EP_3x3mm_P0.65mm"
 			(at 29.21 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -795,7 +795,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package DFN SON:05-08-1681_ADI-M"
+		(property "Footprint" "PL Package QFN:QFN-40-1EP_6x6mm_P0.5mm"
 			(at -33.02 -29.21 0)
 			(show_name no)
 			(do_not_autoplace no)

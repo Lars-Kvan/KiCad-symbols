@@ -1426,7 +1426,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL Package DFN SON:SON65P200X200X80-7N"
+		(property "Footprint" "PL Package DFN SON:WSON-6-1EP_2x2mm_P0.65mm"
 			(at 0.254 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1922,7 +1922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package DFN SON:LMG1210RVRR"
+		(property "Footprint" "PL Package QFN:WQFN-18-1EP_3x4mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3239,7 +3239,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Package DFN SON:CB-12-17_ADI"
+		(property "Footprint" "PL Package BGA CSP:WLCSP-12_1.7x1.39mm_P0.4mm"
 			(at -8.128 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
