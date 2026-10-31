@@ -399,7 +399,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -667,7 +667,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -935,7 +935,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1203,7 +1203,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1471,7 +1471,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1739,7 +1739,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2007,7 +2007,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2275,7 +2275,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2543,7 +2543,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2811,7 +2811,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3079,7 +3079,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3347,7 +3347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3615,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3883,7 +3883,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4151,7 +4151,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KEMET_C0G_Commercial_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KEMET_C0G_Commercial_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,7 +4419,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4687,7 +4687,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +4955,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5223,7 +5223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KEMET_C0G_Automotive_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KEMET_C0G_Automotive_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +5491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5759,7 +5759,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GRM155R62A104KE14D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GRM155R62A104KE14D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5884,7 +5884,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603KRX7R0BB104.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603KRX7R0BB104.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +6009,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GCM21BR72A104KA37L.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GCM21BR72A104KA37L.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6134,7 +6134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GRM31C5C2A104JA01L.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GRM31C5C2A104JA01L.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6259,7 +6259,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6630,7 +6630,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_a4d1e2744bd5d44ba57842651a3fd598.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_a4d1e2744bd5d44ba57842651a3fd598.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6854,7 +6854,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GCM1555C1H101FA16D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GCM1555C1H101FA16D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6979,7 +6979,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7247,7 +7247,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/0805CG101J101NT.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/0805CG101J101NT.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7640,7 +7640,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_a336103d22764ad5cd92ee87c39d397d.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_a336103d22764ad5cd92ee87c39d397d.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7864,7 +7864,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0402KRX7R0BB103.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0402KRX7R0BB103.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7989,7 +7989,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603KRX7R9BB103.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603KRX7R9BB103.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8114,7 +8114,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8382,7 +8382,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/FM31N103J101ECG.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/FM31N103J101ECG.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8507,7 +8507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8775,7 +8775,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_d744d59ba1b76962327cfc10aeaca6bf.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_d744d59ba1b76962327cfc10aeaca6bf.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8999,7 +8999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9267,7 +9267,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9535,7 +9535,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/0805CG100J101NT.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/0805CG100J101NT.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9660,7 +9660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9928,7 +9928,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LMK107BBJ106MALT.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LMK107BBJ106MALT.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10053,7 +10053,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10321,7 +10321,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10589,7 +10589,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10857,7 +10857,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_684e875d5dd1a9aa4ebc638820a9e0a2.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_684e875d5dd1a9aa4ebc638820a9e0a2.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11081,7 +11081,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11349,7 +11349,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11617,7 +11617,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11885,7 +11885,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12153,7 +12153,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12421,7 +12421,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12689,7 +12689,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12957,7 +12957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13225,7 +13225,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13493,7 +13493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13761,7 +13761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14029,7 +14029,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14297,7 +14297,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14565,7 +14565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14833,7 +14833,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15101,7 +15101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15369,7 +15369,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15637,7 +15637,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15905,7 +15905,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16173,7 +16173,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16441,7 +16441,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16709,7 +16709,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16977,7 +16977,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17245,7 +17245,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17513,7 +17513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17781,7 +17781,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18049,7 +18049,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18317,7 +18317,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18585,7 +18585,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18853,7 +18853,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19121,7 +19121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19389,7 +19389,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19657,7 +19657,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19925,7 +19925,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20193,7 +20193,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20461,7 +20461,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20729,7 +20729,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20997,7 +20997,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/TCC0603X7R153K101CT.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/TCC0603X7R153K101CT.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21122,7 +21122,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21390,7 +21390,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21658,7 +21658,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21926,7 +21926,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL10C150JB81PNC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL10C150JB81PNC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22062,7 +22062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22330,7 +22330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22598,7 +22598,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22866,7 +22866,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23134,7 +23134,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23402,7 +23402,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23670,7 +23670,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23938,7 +23938,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24206,7 +24206,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24474,7 +24474,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24742,7 +24742,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25010,7 +25010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25278,7 +25278,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25546,7 +25546,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25814,7 +25814,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26082,7 +26082,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26350,7 +26350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26618,7 +26618,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26886,7 +26886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27154,7 +27154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27422,7 +27422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27690,7 +27690,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27958,7 +27958,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28226,7 +28226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28494,7 +28494,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28762,7 +28762,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GRM1555C1H102JA01D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GRM1555C1H102JA01D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28887,7 +28887,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/C0603C102K5RACTU.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/C0603C102K5RACTU.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29023,7 +29023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29291,7 +29291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC1206JRNPO0BN102.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC1206JRNPO0BN102.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29416,7 +29416,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29684,7 +29684,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29952,7 +29952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GQM2195C2E1R0BB12D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GQM2195C2E1R0BB12D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30066,7 +30066,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL05A105KA5NQNC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL05A105KA5NQNC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30191,7 +30191,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL10B105KP8NNNC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL10B105KP8NNNC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30327,7 +30327,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL21B105KBFNNNE.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL21B105KBFNNNE.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30463,7 +30463,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL31B105KCHNNNE.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL31B105KCHNNNE.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30588,7 +30588,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30856,7 +30856,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_6fec1937daea89b1da9de7c363a248c9.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_6fec1937daea89b1da9de7c363a248c9.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31080,7 +31080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31348,7 +31348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31616,7 +31616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31884,7 +31884,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32152,7 +32152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32420,7 +32420,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_2d52f9c724a24f42a890466c06db51ad.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_2d52f9c724a24f42a890466c06db51ad.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32644,7 +32644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32912,7 +32912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603KRX7R7BB225.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603KRX7R7BB225.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33037,7 +33037,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL21B225KAFNNNE.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL21B225KAFNNNE.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33162,7 +33162,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/HHV1206R7225K101NSPJ.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/HHV1206R7225K101NSPJ.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33287,7 +33287,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/C1210C225K1RACTU.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/C1210C225K1RACTU.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33412,7 +33412,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_a187cd6cde3f2036fabd09a40a6bd18c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_a187cd6cde3f2036fabd09a40a6bd18c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33636,7 +33636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0402KRX7R7BB104.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0402KRX7R7BB104.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33761,7 +33761,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GRM1885C1H242JA01D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GRM1885C1H242JA01D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33886,7 +33886,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34154,7 +34154,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34422,7 +34422,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34690,7 +34690,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34958,7 +34958,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35226,7 +35226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GCM1555C1H201FA16D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GCM1555C1H201FA16D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35351,7 +35351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN201.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN201.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35476,7 +35476,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35744,7 +35744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36012,7 +36012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36280,7 +36280,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36548,7 +36548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36816,7 +36816,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37084,7 +37084,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37352,7 +37352,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37620,7 +37620,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37888,7 +37888,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38156,7 +38156,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38424,7 +38424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38692,7 +38692,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38960,7 +38960,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_a4d1e2744bd5d44ba57842651a3fd598.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_a4d1e2744bd5d44ba57842651a3fd598.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39184,7 +39184,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39452,7 +39452,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39720,7 +39720,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39988,7 +39988,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40256,7 +40256,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40524,7 +40524,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40792,7 +40792,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41060,7 +41060,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41328,7 +41328,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41596,7 +41596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_c3880877699ab22f86b0a69e2efa5c37.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_c3880877699ab22f86b0a69e2efa5c37.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41820,7 +41820,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42088,7 +42088,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN220.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN220.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42213,7 +42213,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42481,7 +42481,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42749,7 +42749,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43017,7 +43017,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43285,7 +43285,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_4a80ce8c82a860151aa12027b98d340e.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_4a80ce8c82a860151aa12027b98d340e.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43509,7 +43509,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43777,7 +43777,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44045,7 +44045,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44313,7 +44313,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44581,7 +44581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44849,7 +44849,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45117,7 +45117,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45385,7 +45385,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45653,7 +45653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45921,7 +45921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46189,7 +46189,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46457,7 +46457,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46725,7 +46725,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KYOCERA_AVX_Surface_Mount_Ceramic_Capacitors.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KYOCERA_AVX_Surface_Mount_Ceramic_Capacitors.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46993,7 +46993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47261,7 +47261,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47529,7 +47529,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47797,7 +47797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48065,7 +48065,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48333,7 +48333,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48601,7 +48601,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48869,7 +48869,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49137,7 +49137,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49405,7 +49405,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49673,7 +49673,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49941,7 +49941,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50209,7 +50209,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50477,7 +50477,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0402KRX7R9BB332.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0402KRX7R9BB332.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50602,7 +50602,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50870,7 +50870,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51138,7 +51138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51406,7 +51406,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51674,7 +51674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51942,7 +51942,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52210,7 +52210,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52478,7 +52478,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52746,7 +52746,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53014,7 +53014,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53282,7 +53282,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53550,7 +53550,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53818,7 +53818,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54086,7 +54086,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54354,7 +54354,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54622,7 +54622,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54890,7 +54890,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55158,7 +55158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55426,7 +55426,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55694,7 +55694,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55962,7 +55962,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56230,7 +56230,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56498,7 +56498,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56766,7 +56766,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/TCC1206COG331J102DT.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/TCC1206COG331J102DT.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56891,7 +56891,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57159,7 +57159,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57427,7 +57427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57695,7 +57695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57963,7 +57963,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58231,7 +58231,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58499,7 +58499,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58767,7 +58767,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59035,7 +59035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59303,7 +59303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59571,7 +59571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59839,7 +59839,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60107,7 +60107,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CQ_HiQ_NP0_16V_to_500V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CQ_HiQ_NP0_16V_to_500V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60375,7 +60375,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60643,7 +60643,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60911,7 +60911,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61179,7 +61179,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61447,7 +61447,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61715,7 +61715,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61983,7 +61983,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62251,7 +62251,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62519,7 +62519,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62787,7 +62787,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63055,7 +63055,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63323,7 +63323,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63591,7 +63591,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63859,7 +63859,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64127,7 +64127,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64395,7 +64395,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64663,7 +64663,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64931,7 +64931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65199,7 +65199,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65467,7 +65467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65735,7 +65735,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66003,7 +66003,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66271,7 +66271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66539,7 +66539,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66807,7 +66807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67075,7 +67075,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_b1266b0c87197fb3f02855f4cd0e28e3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_b1266b0c87197fb3f02855f4cd0e28e3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67299,7 +67299,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL10A475KP8NNNC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL10A475KP8NNNC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67424,7 +67424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL21A475KBQNNNE.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL21A475KBQNNNE.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67549,7 +67549,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/HHV1210R7475K101NSVK.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/HHV1210R7475K101NSVK.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67674,7 +67674,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/HHV1210R7475K101NSVK.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/HHV1210R7475K101NSVK.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67799,7 +67799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_6b8ede00a06a37e0dc5ff61fc377143b.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_6b8ede00a06a37e0dc5ff61fc377143b.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68023,7 +68023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68291,7 +68291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN431.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN431.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68416,7 +68416,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68684,7 +68684,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68952,7 +68952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69220,7 +69220,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69488,7 +69488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69756,7 +69756,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70024,7 +70024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/YFF18PW0J474MT0H0N.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/YFF18PW0J474MT0H0N.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70138,7 +70138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0805KKX7R0BB474.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0805KKX7R0BB474.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70263,7 +70263,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70531,7 +70531,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_42e7c472b300b7eb8b1ebd9205d6b975.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_42e7c472b300b7eb8b1ebd9205d6b975.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70755,7 +70755,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71023,7 +71023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71291,7 +71291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71559,7 +71559,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71827,7 +71827,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72095,7 +72095,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72363,7 +72363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CL10B473KB8NNNC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CL10B473KB8NNNC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72488,7 +72488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72756,7 +72756,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73024,7 +73024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73292,7 +73292,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_c0295b388cd61aa1f55b0de542c7c005.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_c0295b388cd61aa1f55b0de542c7c005.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73516,7 +73516,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73784,7 +73784,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74052,7 +74052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74320,7 +74320,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74588,7 +74588,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_71bd2a50794683b3da6c139c36e0739d.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_71bd2a50794683b3da6c139c36e0739d.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74812,7 +74812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75080,7 +75080,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75348,7 +75348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75616,7 +75616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75884,7 +75884,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76152,7 +76152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76420,7 +76420,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76688,7 +76688,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76956,7 +76956,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77224,7 +77224,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77492,7 +77492,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77760,7 +77760,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78028,7 +78028,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78296,7 +78296,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78564,7 +78564,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78832,7 +78832,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79100,7 +79100,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79368,7 +79368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79636,7 +79636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79904,7 +79904,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80172,7 +80172,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80440,7 +80440,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80708,7 +80708,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80976,7 +80976,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81244,7 +81244,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81512,7 +81512,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/LCSC_bdc20371510e52ba9d1c27c56d85f9cb.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/LCSC_bdc20371510e52ba9d1c27c56d85f9cb.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -81736,7 +81736,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82004,7 +82004,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82272,7 +82272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82540,7 +82540,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -82808,7 +82808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KEMET_C0G_Commercial_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KEMET_C0G_Commercial_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83076,7 +83076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83344,7 +83344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83612,7 +83612,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -83880,7 +83880,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84148,7 +84148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84416,7 +84416,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84684,7 +84684,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -84952,7 +84952,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85220,7 +85220,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85488,7 +85488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -85756,7 +85756,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86024,7 +86024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86292,7 +86292,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86560,7 +86560,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -86828,7 +86828,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87096,7 +87096,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87364,7 +87364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87632,7 +87632,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87900,7 +87900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88168,7 +88168,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88436,7 +88436,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88704,7 +88704,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -88972,7 +88972,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89240,7 +89240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89508,7 +89508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89776,7 +89776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90044,7 +90044,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90312,7 +90312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90580,7 +90580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -90848,7 +90848,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91116,7 +91116,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91384,7 +91384,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91652,7 +91652,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -91920,7 +91920,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92188,7 +92188,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92456,7 +92456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92724,7 +92724,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -92992,7 +92992,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/GCM155R71H822KA55D.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/GCM155R71H822KA55D.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93117,7 +93117,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93385,7 +93385,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KEMET_C0G_Automotive_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KEMET_C0G_Automotive_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93653,7 +93653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -93921,7 +93921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/0603CG8R2C500NT.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/0603CG8R2C500NT.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94035,7 +94035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KYOCERA_AVX_Surface_Mount_Ceramic_Capacitors.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KYOCERA_AVX_Surface_Mount_Ceramic_Capacitors.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94303,7 +94303,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94571,7 +94571,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN821.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/CC0603JRNPO9BN821.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94696,7 +94696,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -94964,7 +94964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95232,7 +95232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95500,7 +95500,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -95768,7 +95768,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_X7R_General_Purpose_High_Capacitance_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96036,7 +96036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96304,7 +96304,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96572,7 +96572,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -96840,7 +96840,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_High_Voltage_NP0_X7R_500V_to_3kV.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97108,7 +97108,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97376,7 +97376,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97644,7 +97644,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -97912,7 +97912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GRM_GJM_GQM_General_MLCC_Catalog.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98180,7 +98180,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98448,7 +98448,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/KEMET_C0G_Commercial_MLCC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/KEMET_C0G_Commercial_MLCC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98716,7 +98716,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -98984,7 +98984,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Murata_GCM_Automotive_C0G_MLCC_Reference.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99252,7 +99252,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_NP0_General_Purpose_16V_to_250V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99520,7 +99520,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -99766,7 +99766,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100012,7 +100012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100258,7 +100258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100504,7 +100504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100750,7 +100750,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -100996,7 +100996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101242,7 +101242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101488,7 +101488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101734,7 +101734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -101980,7 +101980,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102226,7 +102226,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102472,7 +102472,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102718,7 +102718,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -102964,7 +102964,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103210,7 +103210,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103456,7 +103456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103702,7 +103702,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -103948,7 +103948,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104194,7 +104194,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104440,7 +104440,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104686,7 +104686,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104932,7 +104932,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105178,7 +105178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CS_Soft_Termination_16V_to_3kV_2025.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105424,7 +105424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105670,7 +105670,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -105916,7 +105916,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106162,7 +106162,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_CC_Mid_Voltage_100V_to_630V_2022.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -106408,7 +106408,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor MLCC/Datasheets/Yageo_AC_Automotive_NP0_X7R_X7S_6.3V_to_2000V.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

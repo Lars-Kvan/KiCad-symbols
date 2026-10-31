@@ -30,7 +30,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC ADC:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:TSSOP-20_4.4x6.5mm_P0.65mm"
 			(at 7.62 -33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42,7 +42,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC ADC/Datasheets/ADS131M02IPWR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/ADS131M02IPWR.pdf"
 			(at 7.62 -30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -699,7 +699,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC ADC:TSSOP-20_4.4x6.5mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:TSSOP-20_4.4x6.5mm_P0.65mm"
 			(at 7.62 -33.02 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -711,7 +711,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC ADC/Datasheets/ADS131M02IPWR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/ADS131M02IPWR.pdf"
 			(at 7.62 -30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1672,7 +1672,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC ADC:TSSOP-30_4.4x7.8mm_P0.5mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:TSSOP-30_4.4x7.8mm_P0.5mm"
 			(at 5.334 -32.004 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1684,7 +1684,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC ADC/Datasheets/PCM1863DBTR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/PCM1863DBTR.pdf"
 			(at 5.334 -34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2372,7 +2372,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC ADC/Datasheets/PCM1863DBTR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/PCM1863DBTR.pdf"
 			(at -4.826 -62.23 0)
 			(show_name no)
 			(do_not_autoplace no)

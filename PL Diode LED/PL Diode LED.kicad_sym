@@ -551,7 +551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Not Specified"
+		(property "Footprint" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -954,7 +954,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode LED/Datasheets/WS2812B-2020.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode LED/Datasheets/WS2812B-2020.pdf"
 			(at 2.54 -9.525 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1595,7 +1595,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode LED/Datasheets/XINGLIGHT_XL-1608PGC-06_Emerald_Green_LED.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode LED/Datasheets/XINGLIGHT_XL-1608PGC-06_Emerald_Green_LED.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1850,7 +1850,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode LED/Datasheets/XINGLIGHT_XL-1608UGGC_Green_LED.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode LED/Datasheets/XINGLIGHT_XL-1608UGGC_Green_LED.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2105,7 +2105,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode LED/Datasheets/XL-1608SURC-06.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode LED/Datasheets/XL-1608SURC-06.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2271,7 +2271,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode LED/Datasheets/XINGLIGHT_XL-1608SURUGC_Red_Green_LED.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode LED/Datasheets/XINGLIGHT_XL-1608SURUGC_Red_Green_LED.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

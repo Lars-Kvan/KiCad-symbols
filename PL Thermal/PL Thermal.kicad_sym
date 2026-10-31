@@ -39,7 +39,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Thermal/Datasheets/ATS-HP-F6L250S50W-023.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Thermal/Datasheets/ATS-HP-F6L250S50W-023.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1223,7 +1223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Thermal/Datasheets/THJP0612AST1.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Thermal/Datasheets/THJP0612AST1.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

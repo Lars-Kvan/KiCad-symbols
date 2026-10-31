@@ -35,7 +35,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMC"
+		(property "Footprint" "PL Package Diode SMD:D_SMC"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -46,7 +46,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/SMCJ58A.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/SMCJ58A.pdf"
 			(at -1.27 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -250,7 +250,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:USON-10_2.5x1.0mm_P0.5mm"
+		(property "Footprint" "PL Package DFN SON:USON-10_2.5x1.0mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -261,7 +261,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/TPD4E05U06DQAR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/TPD4E05U06DQAR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1576,7 +1576,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:SOT-23-6"
+		(property "Footprint" "PL Package SOT:SOT-23-6"
 			(at 1.27 -6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2041,7 +2041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_PowerDI-123"
+		(property "Footprint" "PL Package Diode SMD:D_PowerDI-123"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2052,7 +2052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Diodes_DFLT5V0A_DFLT220A.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Diodes_DFLT5V0A_DFLT220A.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2285,7 +2285,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2296,7 +2296,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2551,7 +2551,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2562,7 +2562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2817,7 +2817,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2828,7 +2828,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3083,7 +3083,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3094,7 +3094,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3349,7 +3349,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3360,7 +3360,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3615,7 +3615,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3626,7 +3626,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +3881,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3892,7 +3892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4147,7 +4147,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4158,7 +4158,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4413,7 +4413,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4424,7 +4424,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4679,7 +4679,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4690,7 +4690,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4945,7 +4945,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4956,7 +4956,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5211,7 +5211,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5222,7 +5222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5477,7 +5477,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5488,7 +5488,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5743,7 +5743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5754,7 +5754,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6009,7 +6009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6020,7 +6020,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +6275,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6286,7 +6286,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6541,7 +6541,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6552,7 +6552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6807,7 +6807,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6818,7 +6818,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7073,7 +7073,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7084,7 +7084,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7339,7 +7339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7350,7 +7350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7605,7 +7605,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7616,7 +7616,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7871,7 +7871,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7882,7 +7882,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8137,7 +8137,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8148,7 +8148,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8403,7 +8403,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8414,7 +8414,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8669,7 +8669,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8680,7 +8680,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8935,7 +8935,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8946,7 +8946,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9201,7 +9201,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9212,7 +9212,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9467,7 +9467,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9478,7 +9478,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9733,7 +9733,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9744,7 +9744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9999,7 +9999,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10010,7 +10010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10265,7 +10265,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10276,7 +10276,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10531,7 +10531,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10542,7 +10542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10797,7 +10797,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10808,7 +10808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11063,7 +11063,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11074,7 +11074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11329,7 +11329,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11340,7 +11340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11595,7 +11595,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11606,7 +11606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11861,7 +11861,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11872,7 +11872,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12127,7 +12127,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12138,7 +12138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12393,7 +12393,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12404,7 +12404,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12659,7 +12659,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12670,7 +12670,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12925,7 +12925,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12936,7 +12936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13191,7 +13191,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13202,7 +13202,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13457,7 +13457,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13468,7 +13468,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13723,7 +13723,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13734,7 +13734,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13989,7 +13989,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14000,7 +14000,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14255,7 +14255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14266,7 +14266,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14521,7 +14521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14532,7 +14532,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14787,7 +14787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14798,7 +14798,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15053,7 +15053,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15064,7 +15064,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15319,7 +15319,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15330,7 +15330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15585,7 +15585,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15596,7 +15596,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15851,7 +15851,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15862,7 +15862,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16117,7 +16117,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16128,7 +16128,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16383,7 +16383,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16394,7 +16394,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16649,7 +16649,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16660,7 +16660,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16915,7 +16915,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16926,7 +16926,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17181,7 +17181,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17192,7 +17192,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17447,7 +17447,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17458,7 +17458,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17713,7 +17713,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17724,7 +17724,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17979,7 +17979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17990,7 +17990,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_4c7230dc.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18245,7 +18245,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18256,7 +18256,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18511,7 +18511,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18522,7 +18522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18777,7 +18777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode TVS:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18788,7 +18788,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode TVS/Datasheets/Littelfuse_SMAJ_SMA_TVS_Diodes_bf298e2c.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

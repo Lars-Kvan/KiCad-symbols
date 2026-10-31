@@ -277,7 +277,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Resistor Thermistor:R0402"
+		(property "Footprint" "PL Resistor SMD:R0402"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -286,7 +286,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Resistor Thermistor/Datasheets/NCP15XH103F03RC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Resistor Thermistor/Datasheets/NCP15XH103F03RC.pdf"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -410,7 +410,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Resistor Thermistor:R0402"
+		(property "Footprint" "PL Resistor SMD:R0402"
 			(at 0 1.27 0)
 			(effects
 				(font
@@ -419,7 +419,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Resistor Thermistor/Datasheets/NCU15XH103F6SRC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Resistor Thermistor/Datasheets/NCU15XH103F6SRC.pdf"
 			(at 0 1.27 0)
 			(effects
 				(font

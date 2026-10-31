@@ -225,7 +225,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Polymer/Datasheets/SH227M063F1700.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Polymer/Datasheets/SH227M063F1700.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -372,7 +372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Polymer/Datasheets/SH477M063G1700.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Polymer/Datasheets/SH477M063G1700.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -519,7 +519,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Polymer/Datasheets/HV1J476M0810PZ.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Polymer/Datasheets/HV1J476M0810PZ.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -666,7 +666,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Polymer/Datasheets/SV470M101F11R7R1Z00ZZ.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Polymer/Datasheets/SV470M101F11R7R1Z00ZZ.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

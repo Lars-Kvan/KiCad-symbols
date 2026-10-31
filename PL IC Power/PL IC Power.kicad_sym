@@ -33,7 +33,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Power:SOP65P490X110-9N"
+		(property "Footprint" "PL Package SOIC:SOP65P490X110-9N"
 			(at 29.21 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45,7 +45,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Power/Datasheets/LM5085MYX_NOPB.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Power/Datasheets/LM5085MYX_NOPB.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -293,7 +293,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC Power:VSSOP-8_3x3mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:VSSOP-8_3x3mm_P0.65mm"
 			(at 0 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -549,7 +549,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "PL Package SOT:SOT-23-6"
 			(at 1.27 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -561,7 +561,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Power/Datasheets/LMR51610XDBVR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Power/Datasheets/LMR51610XDBVR.pdf"
 			(at 1.27 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -795,7 +795,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Power:05-08-1681_ADI-M"
+		(property "Footprint" "PL Package DFN SON:05-08-1681_ADI-M"
 			(at -33.02 -29.21 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -807,7 +807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Power/Datasheets/LTC7890RUJM#PBF.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Power/Datasheets/LTC7890RUJM#PBF.pdf"
 			(at -33.02 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)

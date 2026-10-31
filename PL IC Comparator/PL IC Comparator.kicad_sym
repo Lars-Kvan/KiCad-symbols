@@ -31,7 +31,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC Comparator:SOT-23-5"
+		(property "Footprint" "PL Package SOT:SOT-23-5"
 			(at 1.27 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42,7 +42,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Comparator/Datasheets/TLV3601DBVR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Comparator/Datasheets/TLV3601DBVR.pdf"
 			(at 0 5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -247,7 +247,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Comparator:VSSOP-8_3x3mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:VSSOP-8_3x3mm_P0.65mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -258,7 +258,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Comparator/Datasheets/TLV3602DGKR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Comparator/Datasheets/TLV3602DGKR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -541,7 +541,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Comparator:TSOT-23-8"
+		(property "Footprint" "PL Package SOT:TSOT-23-8"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -552,7 +552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Comparator/Datasheets/TLV7022DDFR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Comparator/Datasheets/TLV7022DDFR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

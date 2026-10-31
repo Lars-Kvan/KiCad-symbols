@@ -22,7 +22,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "PL Package SOT:SOT-23-6"
 			(at -9.525 -8.89 0)
 			(effects
 				(font
@@ -31,7 +31,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Power Management/Datasheets/AP74700Q.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Power Management/Datasheets/AP74700Q.pdf"
 			(at -9.525 -8.89 0)
 			(effects
 				(font

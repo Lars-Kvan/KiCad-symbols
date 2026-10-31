@@ -305,7 +305,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Power Module/Datasheets/173950375.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Power Module/Datasheets/173950375.pdf"
 			(at 68.072 1.778 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -540,7 +540,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Power Module/Datasheets/B1212S-1WR3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Power Module/Datasheets/B1212S-1WR3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -795,7 +795,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Power Module/Datasheets/RFM-0505S.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Power Module/Datasheets/RFM-0505S.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

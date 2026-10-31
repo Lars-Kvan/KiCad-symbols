@@ -30,7 +30,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Logic:SC-70-5"
+		(property "Footprint" "PL Package SOT:SC-70-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41,7 +41,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Logic/Datasheets/SN74LVC1G08DCKR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Logic/Datasheets/SN74LVC1G08DCKR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -272,7 +272,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC Logic:SC-70-5"
+		(property "Footprint" "PL Package SOT:SC-70-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -474,7 +474,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Logic:MSOP-8_3x3mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-8_3x3mm_P0.65mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -485,7 +485,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Logic/Datasheets/SN74LVC1G74DCTR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Logic/Datasheets/SN74LVC1G74DCTR.pdf"
 			(at 36.322 -11.938 0)
 			(show_name no)
 			(do_not_autoplace no)

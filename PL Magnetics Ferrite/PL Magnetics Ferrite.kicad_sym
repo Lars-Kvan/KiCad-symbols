@@ -45,7 +45,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/BPH403025R5-530T.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/BPH403025R5-530T.pdf"
 			(at -27.432 -1.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -249,7 +249,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/BPH853025R5-101T.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/BPH853025R5-101T.pdf"
 			(at -27.432 -1.27 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -437,7 +437,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -703,7 +703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -969,7 +969,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1235,7 +1235,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1501,7 +1501,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1767,7 +1767,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2033,7 +2033,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2299,7 +2299,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2565,7 +2565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2831,7 +2831,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3097,7 +3097,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3363,7 +3363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3629,7 +3629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3895,7 +3895,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4161,7 +4161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4427,7 +4427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4693,7 +4693,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM15_0402_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4959,7 +4959,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5225,7 +5225,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5491,7 +5491,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5757,7 +5757,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6023,7 +6023,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6289,7 +6289,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6555,7 +6555,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6821,7 +6821,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7087,7 +7087,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7353,7 +7353,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM18_0603_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7619,7 +7619,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7885,7 +7885,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8151,7 +8151,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8417,7 +8417,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8683,7 +8683,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8949,7 +8949,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_BLM21_0805_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9380,7 +9380,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Bourns_MH_High_Current_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Bourns_MH_High_Current_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9646,7 +9646,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Bourns_MH_High_Current_Chip_Ferrite_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Bourns_MH_High_Current_Chip_Ferrite_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9912,7 +9912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MMZ2012_0805_Automotive_Signal_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MMZ2012_0805_Automotive_Signal_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10178,7 +10178,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10444,7 +10444,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10710,7 +10710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10976,7 +10976,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11242,7 +11242,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11508,7 +11508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ1608_0603_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11774,7 +11774,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12040,7 +12040,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12306,7 +12306,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12572,7 +12572,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12838,7 +12838,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Commercial_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13104,7 +13104,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Automotive_Power_Line_Chip_Beads.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/TDK_MPZ2012_0805_Automotive_Power_Line_Chip_Beads.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13370,7 +13370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_NFZ15SG_0402_Chip_Noise_Filter.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_NFZ15SG_0402_Chip_Noise_Filter.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13636,7 +13636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/Murata_NFZ15SG_0402_Chip_Noise_Filter.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/Murata_NFZ15SG_0402_Chip_Noise_Filter.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13902,7 +13902,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_f9c8940e4d60348b4726fdc00ebc9617.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_f9c8940e4d60348b4726fdc00ebc9617.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14124,7 +14124,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_b6391e0591c67c7d4479fe24aae6837a.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_b6391e0591c67c7d4479fe24aae6837a.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14346,7 +14346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_c330eca84c0e1b1c45e4eb69c63a5945.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_c330eca84c0e1b1c45e4eb69c63a5945.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14568,7 +14568,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14790,7 +14790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_b6391e0591c67c7d4479fe24aae6837a.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_b6391e0591c67c7d4479fe24aae6837a.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15012,7 +15012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_b6391e0591c67c7d4479fe24aae6837a.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_b6391e0591c67c7d4479fe24aae6837a.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15234,7 +15234,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_eb828dfe1bf411c26336ec7bcae5b1c6.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_eb828dfe1bf411c26336ec7bcae5b1c6.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15456,7 +15456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_178de9d07cda0ea240f663d9138842a0.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_178de9d07cda0ea240f663d9138842a0.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15678,7 +15678,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15900,7 +15900,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_4b8ab882f9d6cade41a0c4c4057fcad9.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_4b8ab882f9d6cade41a0c4c4057fcad9.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16122,7 +16122,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_178de9d07cda0ea240f663d9138842a0.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_178de9d07cda0ea240f663d9138842a0.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16344,7 +16344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16566,7 +16566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_64cefb607523e0414bb4d2a88e845805.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16788,7 +16788,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_2dc3f5ce82a986cba15dc0e9d0ed663d.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_2dc3f5ce82a986cba15dc0e9d0ed663d.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17010,7 +17010,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Ferrite/Datasheets/LCSC_4b8ab882f9d6cade41a0c4c4057fcad9.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Ferrite/Datasheets/LCSC_4b8ab882f9d6cade41a0c4c4057fcad9.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

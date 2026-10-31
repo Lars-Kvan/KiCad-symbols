@@ -34,7 +34,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PL Package SOT:SOT-223-3_TabPin2"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47,7 +47,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Transistor BJT/Datasheets/BCP56-16.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Transistor BJT/Datasheets/BCP56-16.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -314,7 +314,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Transistor BJT:SOT-23-3"
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -327,7 +327,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Transistor BJT/Datasheets/MMBT3904TT1G.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Transistor BJT/Datasheets/MMBT3904TT1G.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -553,7 +553,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Transistor BJT:SOT-23-3"
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -792,7 +792,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PL Package SOT:SOT-223-3_TabPin2"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -805,7 +805,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Transistor BJT/Datasheets/BCP53.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Transistor BJT/Datasheets/BCP53.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1072,7 +1072,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Transistor BJT:SOT-23-3"
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1085,7 +1085,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Transistor BJT/Datasheets/MMBT5401.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Transistor BJT/Datasheets/MMBT5401.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1305,7 +1305,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Transistor BJT:SOT-23-3"
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1318,7 +1318,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Transistor BJT/Datasheets/MMBTA92-7-F.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Transistor BJT/Datasheets/MMBTA92-7-F.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1560,7 +1560,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline"
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1573,7 +1573,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Transistor BJT/Datasheets/datasheet.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Transistor BJT/Datasheets/datasheet.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

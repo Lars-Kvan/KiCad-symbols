@@ -41,7 +41,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Display/Datasheets/HS96L03W2C03.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Display/Datasheets/HS96L03W2C03.pdf"
 			(at 72.644 29.464 0)
 			(show_name no)
 			(do_not_autoplace no)

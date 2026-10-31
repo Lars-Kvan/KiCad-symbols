@@ -27,7 +27,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC USB Interface:SOIC127P1032X265-16N"
+		(property "Footprint" "PL Package SOIC:SOIC127P1032X265-16N"
 			(at 0 -17.78 0)
 			(effects
 				(font
@@ -36,7 +36,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC USB Interface/Datasheets/ADUM3160BRWZ-RL.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC USB Interface/Datasheets/ADUM3160BRWZ-RL.pdf"
 			(at -5.08 0 0)
 			(effects
 				(font

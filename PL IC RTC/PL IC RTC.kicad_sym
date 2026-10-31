@@ -30,7 +30,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC RTC:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "PL Package SOIC:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)

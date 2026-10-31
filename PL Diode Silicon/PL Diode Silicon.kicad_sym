@@ -45,7 +45,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode Silicon/Datasheets/1N4001 M1.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode Silicon/Datasheets/1N4001 M1.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -241,7 +241,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode Silicon:SOT-363_SC-70-6"
+		(property "Footprint" "PL Package SOT:SOT-363_SC-70-6"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -252,7 +252,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode Silicon/Datasheets/BAV199DW.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode Silicon/Datasheets/BAV199DW.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -603,7 +603,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode Silicon:SOT-23-3"
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at -1.27 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -614,7 +614,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode Silicon/Datasheets/BAV199WQ-7.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode Silicon/Datasheets/BAV199WQ-7.pdf"
 			(at -1.27 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -868,7 +868,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode Silicon:SOD-323"
+		(property "Footprint" "PL Package Diode SMD:SOD-323"
 			(at 0 -4.445 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -879,7 +879,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode Silicon/Datasheets/BAV21WS.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode Silicon/Datasheets/BAV21WS.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1074,7 +1074,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode Silicon:SOT-523"
+		(property "Footprint" "PL Package SOT:SOT-523"
 			(at -1.27 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1085,7 +1085,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode Silicon/Datasheets/BAW156T-7-F.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode Silicon/Datasheets/BAW156T-7-F.pdf"
 			(at -1.27 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1339,7 +1339,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Diode Silicon:D_SMA"
+		(property "Footprint" "PL Package Diode SMD:D_SMA"
 			(at 0 -4.445 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1350,7 +1350,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Diode Silicon/Datasheets/US1B-13-F.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Diode Silicon/Datasheets/US1B-13-F.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

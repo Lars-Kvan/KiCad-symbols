@@ -744,7 +744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Electromechanical Button/Datasheets/TS-1088-AR02016.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Electromechanical Button/Datasheets/TS-1088-AR02016.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

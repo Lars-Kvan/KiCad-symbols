@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Voltage Reference/Datasheets/LM431AIM3X_NOPB.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Voltage Reference/Datasheets/LM431AIM3X_NOPB.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

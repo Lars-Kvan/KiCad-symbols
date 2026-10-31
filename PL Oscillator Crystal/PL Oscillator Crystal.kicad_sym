@@ -36,7 +36,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/831019082.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/831019082.pdf"
 			(at -2.54 0 0)
 			(effects
 				(font
@@ -238,7 +238,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/Y32258.192MNCCZ.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/Y32258.192MNCCZ.pdf"
 			(at -2.54 0 0)
 			(effects
 				(font
@@ -874,7 +874,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/ABM8-272-T3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/ABM8-272-T3.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -982,7 +982,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/ECS-245.7-18-4XEN.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/ECS-245.7-18-4XEN.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1107,7 +1107,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/HCI_SMD3215-2P_Crystal_f76eff92.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/HCI_SMD3215-2P_Crystal_f76eff92.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1330,7 +1330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/HCI_SMD3215-2P_Crystal_f76eff92.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/HCI_SMD3215-2P_Crystal_f76eff92.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1553,7 +1553,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1776,7 +1776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1999,7 +1999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2222,7 +2222,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2445,7 +2445,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2668,7 +2668,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2891,7 +2891,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3114,7 +3114,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3337,7 +3337,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3560,7 +3560,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3783,7 +3783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4006,7 +4006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4229,7 +4229,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4452,7 +4452,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_b336a5b5.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4675,7 +4675,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/TKD_SMD2016-4P_Crystal_65d84f71.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/TKD_SMD2016-4P_Crystal_65d84f71.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4898,7 +4898,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/Yajingxin_SMD2016-4P_Crystal_61996453.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/Yajingxin_SMD2016-4P_Crystal_61996453.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5121,7 +5121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/Yajingxin_SMD2016-4P_Crystal_f1d90cc1.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/Yajingxin_SMD2016-4P_Crystal_f1d90cc1.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5344,7 +5344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/Yajingxin_SMD2016-4P_Crystal_30211ab2.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/Yajingxin_SMD2016-4P_Crystal_30211ab2.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5567,7 +5567,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5790,7 +5790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD3215-2P_Crystal_816678a8.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD3215-2P_Crystal_816678a8.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6013,7 +6013,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD3215-2P_Crystal_3ea87839.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD3215-2P_Crystal_3ea87839.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6236,7 +6236,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6459,7 +6459,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6682,7 +6682,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6905,7 +6905,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7128,7 +7128,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7351,7 +7351,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7574,7 +7574,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7797,7 +7797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8020,7 +8020,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8243,7 +8243,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8466,7 +8466,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8689,7 +8689,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8912,7 +8912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9135,7 +9135,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9358,7 +9358,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9581,7 +9581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9804,7 +9804,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10027,7 +10027,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10250,7 +10250,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10473,7 +10473,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/YXC Crystal Oscillators_SMD2016-4P_Crystal_03f32cc3.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10696,7 +10696,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/muRata_SMD2016-4P_Crystal_b874d35f.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/muRata_SMD2016-4P_Crystal_b874d35f.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10919,7 +10919,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/muRata_SMD2016-4P_Crystal_1efcbade.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/muRata_SMD2016-4P_Crystal_1efcbade.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11142,7 +11142,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Oscillator Crystal/Datasheets/muRata_SMD2016-4P_Crystal_1efcbade.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Oscillator Crystal/Datasheets/muRata_SMD2016-4P_Crystal_1efcbade.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

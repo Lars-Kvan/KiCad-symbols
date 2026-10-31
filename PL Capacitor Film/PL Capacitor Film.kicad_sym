@@ -349,7 +349,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -585,7 +585,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1050,7 +1050,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1286,7 +1286,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1522,7 +1522,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1758,7 +1758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1994,7 +1994,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MSR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MSR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2223,7 +2223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2459,7 +2459,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2695,7 +2695,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2931,7 +2931,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3167,7 +3167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3403,7 +3403,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3639,7 +3639,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4111,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4347,7 +4347,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4583,7 +4583,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4819,7 +4819,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5055,7 +5055,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5291,7 +5291,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5527,7 +5527,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5999,7 +5999,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6228,7 +6228,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6464,7 +6464,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7387,7 +7387,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7623,7 +7623,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7859,7 +7859,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8095,7 +8095,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8324,7 +8324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9712,7 +9712,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9948,7 +9948,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10184,7 +10184,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10420,7 +10420,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10656,7 +10656,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10892,7 +10892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/DME.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/DME.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11121,7 +11121,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11357,7 +11357,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11593,7 +11593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11829,7 +11829,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12065,7 +12065,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12301,7 +12301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12537,7 +12537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12773,7 +12773,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13009,7 +13009,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13245,7 +13245,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13710,7 +13710,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3016_PME271Y_Y2_250.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3016_PME271Y_Y2_250.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13946,7 +13946,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14182,7 +14182,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14418,7 +14418,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14654,7 +14654,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14890,7 +14890,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15126,7 +15126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15362,7 +15362,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15598,7 +15598,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15834,7 +15834,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16070,7 +16070,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16306,7 +16306,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16542,7 +16542,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3067_RSB.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3067_RSB.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16785,7 +16785,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17021,7 +17021,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17257,7 +17257,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17493,7 +17493,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17729,7 +17729,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17965,7 +17965,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/mkt370.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/mkt370.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18208,7 +18208,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18902,7 +18902,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19138,7 +19138,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19374,7 +19374,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19610,7 +19610,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19846,7 +19846,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20082,7 +20082,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20318,7 +20318,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20783,7 +20783,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21012,7 +21012,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21248,7 +21248,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21484,7 +21484,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21713,7 +21713,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21949,7 +21949,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22185,7 +22185,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22421,7 +22421,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22657,7 +22657,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22893,7 +22893,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23365,7 +23365,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23594,7 +23594,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/DME.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/DME.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23823,7 +23823,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24753,7 +24753,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24982,7 +24982,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25676,7 +25676,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25912,7 +25912,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26835,7 +26835,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/X1_B32911_916.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/X1_B32911_916.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27071,7 +27071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27307,7 +27307,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27543,7 +27543,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27779,7 +27779,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28015,7 +28015,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28473,7 +28473,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28709,7 +28709,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28945,7 +28945,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29181,7 +29181,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29417,7 +29417,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29653,7 +29653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -29889,7 +29889,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30125,7 +30125,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -30805,7 +30805,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31041,7 +31041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31277,7 +31277,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31513,7 +31513,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31749,7 +31749,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -31985,7 +31985,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32221,7 +32221,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32457,7 +32457,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32693,7 +32693,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32929,7 +32929,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33165,7 +33165,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33401,7 +33401,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33637,7 +33637,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -33873,7 +33873,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34109,7 +34109,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34345,7 +34345,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -34581,7 +34581,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35046,7 +35046,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35282,7 +35282,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35754,7 +35754,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36691,7 +36691,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36927,7 +36927,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -37163,7 +37163,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3093_R46_X2_275_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38093,7 +38093,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3095_R46_X2_310_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3095_R46_X2_310_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38329,7 +38329,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38565,7 +38565,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -38801,7 +38801,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39509,7 +39509,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3016_PME271Y_Y2_250.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3016_PME271Y_Y2_250.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39745,7 +39745,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -39981,7 +39981,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40439,7 +40439,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40675,7 +40675,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -40911,7 +40911,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41147,7 +41147,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41383,7 +41383,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41619,7 +41619,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41855,7 +41855,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42091,7 +42091,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42327,7 +42327,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42563,7 +42563,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42799,7 +42799,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/X1_B32911_916.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/X1_B32911_916.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43035,7 +43035,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43507,7 +43507,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/mkp3382x2.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/mkp3382x2.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -43743,7 +43743,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3095_R46_X2_310_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3095_R46_X2_310_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44208,7 +44208,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44444,7 +44444,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44680,7 +44680,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -44916,7 +44916,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45152,7 +45152,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45388,7 +45388,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -45853,7 +45853,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47227,7 +47227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/DME.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/DME.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47456,7 +47456,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47692,7 +47692,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -47928,7 +47928,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48164,7 +48164,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48400,7 +48400,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48636,7 +48636,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -48872,7 +48872,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49108,7 +49108,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49344,7 +49344,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49580,7 +49580,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -49816,7 +49816,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50052,7 +50052,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50288,7 +50288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50524,7 +50524,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50760,7 +50760,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -50996,7 +50996,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51232,7 +51232,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51697,7 +51697,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -51933,7 +51933,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52169,7 +52169,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52405,7 +52405,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -52641,7 +52641,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53106,7 +53106,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53335,7 +53335,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -53807,7 +53807,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54036,7 +54036,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54272,7 +54272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54508,7 +54508,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54744,7 +54744,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54980,7 +54980,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55667,7 +55667,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3100_R41_Y2_300.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3100_R41_Y2_300.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -55903,7 +55903,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56132,7 +56132,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56368,7 +56368,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56604,7 +56604,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -56840,7 +56840,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57076,7 +57076,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57312,7 +57312,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -57548,7 +57548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58013,7 +58013,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MKT_B32932_936.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MKT_B32932_936.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58249,7 +58249,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/X1_B32911_916.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/X1_B32911_916.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58721,7 +58721,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -58957,7 +58957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59193,7 +59193,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59429,7 +59429,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59665,7 +59665,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -59901,7 +59901,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60137,7 +60137,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60373,7 +60373,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60609,7 +60609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61074,7 +61074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61310,7 +61310,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61546,7 +61546,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -61782,7 +61782,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MMR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MMR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62011,7 +62011,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62247,7 +62247,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62483,7 +62483,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3016_PME271Y_Y2_250.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3016_PME271Y_Y2_250.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -62955,7 +62955,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3096_R47_X2_440.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3096_R47_X2_440.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63191,7 +63191,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63427,7 +63427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63663,7 +63663,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -63892,7 +63892,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64128,7 +64128,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64364,7 +64364,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -64836,7 +64836,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65072,7 +65072,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MKP.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MKP.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65301,7 +65301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65537,7 +65537,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -65773,7 +65773,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66009,7 +66009,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y1_B81123.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -66703,7 +66703,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67175,7 +67175,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3094_R46_X2_275_110C_MIN.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67640,7 +67640,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/Y2_B32021_026.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67876,7 +67876,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68112,7 +68112,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68348,7 +68348,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/MKT_B32932_936.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/MKT_B32932_936.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -68820,7 +68820,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3095_R46_X2_310_110C.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3095_R46_X2_310_110C.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69056,7 +69056,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69292,7 +69292,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69528,7 +69528,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -69764,7 +69764,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70000,7 +70000,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70694,7 +70694,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -70930,7 +70930,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71166,7 +71166,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71402,7 +71402,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -71874,7 +71874,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72110,7 +72110,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72346,7 +72346,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72582,7 +72582,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -72818,7 +72818,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/F3294_PHE850.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73054,7 +73054,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73290,7 +73290,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73755,7 +73755,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74449,7 +74449,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74685,7 +74685,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74921,7 +74921,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75157,7 +75157,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75393,7 +75393,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76087,7 +76087,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76552,7 +76552,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -76788,7 +76788,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77024,7 +77024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77260,7 +77260,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77496,7 +77496,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77732,7 +77732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -77961,7 +77961,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78197,7 +78197,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78433,7 +78433,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -78898,7 +78898,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79370,7 +79370,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -79606,7 +79606,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/KEM_F3101_R82.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80071,7 +80071,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/x2_b32921_928.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80307,7 +80307,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -80543,7 +80543,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Capacitor Film/Datasheets/b32520_529.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Capacitor Film/Datasheets/b32520_529.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

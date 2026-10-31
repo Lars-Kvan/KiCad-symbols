@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC LED Driver:SOT-23-6"
+		(property "Footprint" "PL Package SOT:SOT-23-6"
 			(at 0 -25.146 0)
 			(show_name no)
 			(do_not_autoplace no)

@@ -30,7 +30,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC ADC:MSOP-10_3x3mm_P0.5mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-10_3x3mm_P0.5mm"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41,7 +41,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC DAC/Datasheets/AD9833BRMZ.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC DAC/Datasheets/AD9833BRMZ.pdf"
 			(at -1.27 7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -352,7 +352,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC DAC:VSSOP-8_3x3mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:VSSOP-8_3x3mm_P0.65mm"
 			(at 0 -12.065 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -363,7 +363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC DAC/Datasheets/DAC8560ICDGKR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC DAC/Datasheets/DAC8560ICDGKR.pdf"
 			(at 0 -14.605 0)
 			(show_name no)
 			(do_not_autoplace no)

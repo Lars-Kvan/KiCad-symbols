@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/61200621621.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/61200621621.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -891,7 +891,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/61204021621.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/61204021621.pdf"
 			(at -1.27 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2186,7 +2186,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/0470531000.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/0470531000.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2483,7 +2483,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/440055-8.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/440055-8.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8562,7 +8562,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/SM03B-SRSS-TB.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/SM03B-SRSS-TB.pdf"
 			(at 2.54 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8790,7 +8790,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/PH-01226.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/PH-01226.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9363,7 +9363,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/61202621621.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/61202621621.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9475,7 +9475,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Header/Datasheets/61203421621.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Header/Datasheets/61203421621.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

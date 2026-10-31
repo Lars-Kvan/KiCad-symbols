@@ -42,7 +42,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/FTC201610S1R0MBCA.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/FTC201610S1R0MBCA.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -317,7 +317,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/SRN6045-1R0Y.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/SRN6045-1R0Y.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -603,7 +603,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/TYS40301R0N-10.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/TYS40301R0N-10.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1219,7 +1219,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/744393665012.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/744393665012.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1797,7 +1797,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/SRN8040-101M.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/SRN8040-101M.pdf"
 			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2375,7 +2375,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/SRR1280-180M.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/SRR1280-180M.pdf"
 			(at 0 0 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2615,7 +2615,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/SER2010-102MLD.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/SER2010-102MLD.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3231,7 +3231,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/7443936050022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/7443936050022.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3517,7 +3517,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/IHSR6767GZERR22M5A.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/IHSR6767GZERR22M5A.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3803,7 +3803,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/7443763521022.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/7443763521022.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4084,7 +4084,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL Magnetics Inductor Power:L0805"
+		(property "Footprint" "PL Magnetics Inductor SMD:L0805"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4095,7 +4095,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/MGFL2012F3R3MT-LF.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/MGFL2012F3R3MT-LF.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4330,7 +4330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Power/Datasheets/CPEX3635L-4R7MC.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Power/Datasheets/CPEX3635L-4R7MC.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

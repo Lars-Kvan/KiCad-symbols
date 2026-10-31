@@ -27,7 +27,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Battery:WQFN-HR18_RYK_TEX"
+		(property "Footprint" "PL Package QFN:WQFN-HR18_RYK_TEX"
 			(at -4.572 48.514 0)
 			(effects
 				(font
@@ -37,7 +37,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Battery/Datasheets/BQ25622ERYKR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Battery/Datasheets/BQ25622ERYKR.pdf"
 			(at 4.572 46.99 0)
 			(effects
 				(font

@@ -30,7 +30,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Interface:TSSOP-24_4.4x7.8mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:TSSOP-24_4.4x7.8mm_P0.65mm"
 			(at 0 -25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -41,7 +41,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Interface/Datasheets/TCA9548APWR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Interface/Datasheets/TCA9548APWR.pdf"
 			(at 1.27 6.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -601,7 +601,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC Interface:LQFP-48_7x7mm_P0.5mm"
+		(property "Footprint" "PL Package QFP:LQFP-48_7x7mm_P0.5mm"
 			(at 0 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)

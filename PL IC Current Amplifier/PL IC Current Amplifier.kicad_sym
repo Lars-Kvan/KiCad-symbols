@@ -30,7 +30,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "PL IC Current Amplifier:TSSOP-8_3x3mm_P0.65mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:TSSOP-8_3x3mm_P0.65mm"
 			(at 1.27 -8.89 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -289,7 +289,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Current Amplifier:SOT-23-5"
+		(property "Footprint" "PL Package SOT:SOT-23-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -300,7 +300,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Current Amplifier/Datasheets/INA138NA_3K.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Current Amplifier/Datasheets/INA138NA_3K.pdf"
 			(at 0 0.127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -527,7 +527,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Current Amplifier:SOT-23-5"
+		(property "Footprint" "PL Package SOT:SOT-23-5"
 			(at 1.27 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -538,7 +538,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Current Amplifier/Datasheets/INA180A1IDBVR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Current Amplifier/Datasheets/INA180A1IDBVR.pdf"
 			(at 3.81 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -776,7 +776,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Current Amplifier/Datasheets/INA199A1DCKR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Current Amplifier/Datasheets/INA199A1DCKR.pdf"
 			(at 3.81 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1032,7 +1032,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Current Amplifier/Datasheets/INA199A3DCKR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Current Amplifier/Datasheets/INA199A3DCKR.pdf"
 			(at 3.81 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1288,7 +1288,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Current Amplifier/Datasheets/MAX49921FATA_VY+T.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Current Amplifier/Datasheets/MAX49921FATA_VY+T.pdf"
 			(at 3.81 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)

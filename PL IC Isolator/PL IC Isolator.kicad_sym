@@ -30,7 +30,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Isolator:SSOP-16_3.9x4.9mm_P0.635mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:SSOP-16_3.9x4.9mm_P0.635mm"
 			(at 5.715 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -42,7 +42,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Isolator/Datasheets/ISO7762FDBQR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Isolator/Datasheets/ISO7762FDBQR.pdf"
 			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -610,7 +610,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Isolator:SSOP-16_3.9x4.9mm_P0.635mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:SSOP-16_3.9x4.9mm_P0.635mm"
 			(at 5.715 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -622,7 +622,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Isolator/Datasheets/ISO7762QDBQRQ1.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Isolator/Datasheets/ISO7762QDBQRQ1.pdf"
 			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1190,7 +1190,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Isolator:SOIC-16W_7.5x10.3mm_P1.27mm"
+		(property "Footprint" "PL Package SOIC:SOIC-16W_7.5x10.3mm_P1.27mm"
 			(at 5.715 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1202,7 +1202,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Isolator/Datasheets/NSI8262W1-DSWR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Isolator/Datasheets/NSI8262W1-DSWR.pdf"
 			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1759,7 +1759,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Isolator:SOIC-16_3.9x9.9mm_P1.27mm"
+		(property "Footprint" "PL Package SOIC:SOIC-16_3.9x9.9mm_P1.27mm"
 			(at 5.715 -13.97 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1771,7 +1771,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Isolator/Datasheets/π140U31.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Isolator/Datasheets/π140U31.pdf"
 			(at 10.16 -2.54 0)
 			(show_name no)
 			(do_not_autoplace no)

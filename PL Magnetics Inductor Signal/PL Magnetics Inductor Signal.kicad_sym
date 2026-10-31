@@ -31,7 +31,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL Magnetics Inductor Signal:L0805"
+		(property "Footprint" "PL Magnetics Inductor SMD:L0805"
 			(at 0 0 0)
 			(effects
 				(font
@@ -40,7 +40,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Signal/Datasheets/C19188767.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Signal/Datasheets/C19188767.pdf"
 			(at 0 0 90)
 			(effects
 				(font
@@ -387,7 +387,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL Magnetics Inductor Signal:L0805"
+		(property "Footprint" "PL Magnetics Inductor SMD:L0805"
 			(at 0 0 0)
 			(effects
 				(font
@@ -396,7 +396,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Magnetics Inductor Signal/Datasheets/MLZ2012N6R8LT000.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Magnetics Inductor Signal/Datasheets/MLZ2012N6R8LT000.pdf"
 			(at 0 0 90)
 			(effects
 				(font
