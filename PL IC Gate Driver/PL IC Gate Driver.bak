@@ -30,7 +30,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Gate Driver:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "PL Package SOIC:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 0.254 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -532,7 +532,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+		(property "Footprint" "PL Package SOT:SOT-23-6"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -954,7 +954,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Gate Driver:DSBGA-6_0.855x1.255mm_Layout2x3_P0.4mm_LevelC"
+		(property "Footprint" "PL Package BGA CSP:DSBGA-6_0.855x1.255mm_Layout2x3_P0.4mm_LevelC"
 			(at 0.254 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -965,7 +965,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Gate Driver/Datasheets/LMG1020YFFR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Gate Driver/Datasheets/LMG1020YFFR.pdf"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1426,7 +1426,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Gate Driver:SON65P200X200X80-7N"
+		(property "Footprint" "PL Package DFN SON:WSON-6-1EP_2x2mm_P0.65mm"
 			(at 0.254 -20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1437,7 +1437,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Gate Driver/Datasheets/LMG1025QDEERQ1.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Gate Driver/Datasheets/LMG1025QDEERQ1.pdf"
 			(at 0 -19.05 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1922,7 +1922,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Power:LMG1210RVRR"
+		(property "Footprint" "PL Package QFN:WQFN-18-1EP_3x4mm_P0.5mm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1933,7 +1933,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Gate Driver/Datasheets/LMG1210RVRR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Gate Driver/Datasheets/LMG1210RVRR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3239,7 +3239,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PL IC Gate Driver:CB-12-17_ADI"
+		(property "Footprint" "PL Package BGA CSP:WLCSP-12_1.7x1.39mm_P0.4mm"
 			(at -8.128 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4149,7 +4149,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Gate Driver:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm"
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-10-1EP_3x3mm_P0.5mm_EP1.68x1.88mm"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4160,7 +4160,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Gate Driver/Datasheets/LTC7001JMSE#TRPBF.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Gate Driver/Datasheets/LTC7001JMSE#TRPBF.pdf"
 			(at 0.762 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4510,7 +4510,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Footprint" "PL IC Gate Driver:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm"
+		(property "Footprint" "PL Package SOIC:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.95x4.9mm_Mask2.71x3.4mm"
 			(at 0 -12.065 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4521,7 +4521,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Gate Driver/Datasheets/UCC27211DR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Gate Driver/Datasheets/UCC27211DR.pdf"
 			(at 0 21.59 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4558,6 +4558,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4568,6 +4569,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4578,6 +4580,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4588,6 +4591,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4598,6 +4602,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5046,7 +5051,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL IC Power:SOT-23-5"
+		(property "Footprint" "PL Package SOT:SOT-23-5"
 			(at 0 -12.065 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5057,7 +5062,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL IC Gate Driver/Datasheets/UCC27517DBVR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC Gate Driver/Datasheets/UCC27517DBVR.pdf"
 			(at 0 19.05 0)
 			(show_name no)
 			(do_not_autoplace no)

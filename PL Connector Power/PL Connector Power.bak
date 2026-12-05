@@ -45,7 +45,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Power/Datasheets/7461383.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Power/Datasheets/7461383.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -67,19 +67,7 @@
 				)
 			)
 		)
-		(property "MF" "Wurth Electronics"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
-		(property "SnapEDA_Link" "https://www.snapeda.com/parts/7461383/Wurth+Electronics/view-part/?ref=snap"
+		(property "Manufacturer" "Wurth Electronics"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -104,39 +92,6 @@
 			)
 		)
 		(property "Rated Current" "180A"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Rated Voltage" "N/A"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" "N/A"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pin Count" "N/A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -578,7 +533,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Power/Datasheets/AMT0450017DB0000G.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Power/Datasheets/AMT0450017DB0000G.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1071,7 +1026,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Power/Datasheets/0430450200.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Power/Datasheets/0430450200.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1105,17 +1060,6 @@
 			)
 		)
 		(property "Rated Voltage" "600V"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" "N/A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1283,7 +1227,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Power/Datasheets/XT60PW-M.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Power/Datasheets/XT60PW-M.pdf"
 			(at -0.508 3.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1338,16 +1282,6 @@
 			)
 		)
 		(property "Rated Voltage" "500V"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" "N/A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1570,7 +1504,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Power/Datasheets/XT90PW-F30.G.Y.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Power/Datasheets/XT90PW-F30.G.Y.pdf"
 			(at 0.254 11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1618,6 +1552,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1628,16 +1563,7 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" "N/A"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1766,7 +1692,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 0 0)
+				(at -5.08 -2.54 0)
 				(length 3.81)
 				(name "Pin_1"
 					(effects
@@ -1784,7 +1710,7 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -2.54 0)
+				(at -5.08 0 0)
 				(length 3.81)
 				(name "Pin_2"
 					(effects
@@ -1883,7 +1809,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector Power/Datasheets/XT90PW-M.G.Y.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector Power/Datasheets/XT90PW-M.G.Y.pdf"
 			(at -0.508 3.556 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1939,16 +1865,6 @@
 			)
 		)
 		(property "Number of Contacts" "2"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Pitch" "N/A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

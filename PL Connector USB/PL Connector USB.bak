@@ -15,7 +15,6 @@
 			(at 0 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -27,7 +26,6 @@
 			(at 0 56.134 0)
 			(show_name no)
 			(do_not_autoplace no)
-			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -47,7 +45,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector USB/Datasheets/GSB1C4621DSHR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector USB/Datasheets/GSB1C4621DSHR.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -672,7 +670,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL_SYMBOL_DIR}/PL Connector USB/Datasheets/UJ2-BH-BL1-TH.pdf"
+		(property "Datasheet" "${PL}/symbols/PL Connector USB/Datasheets/UJ2-BH-BL1-TH.pdf"
 			(at 3.81 -1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
