@@ -214,7 +214,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin input line
 				(at 1.27 -2.54 90)
 				(length 2.54)
 				(name "SCL"
@@ -232,7 +232,7 @@
 					)
 				)
 			)
-			(pin power_in line
+			(pin bidirectional line
 				(at 3.81 -2.54 90)
 				(length 2.54)
 				(name "SDA"
