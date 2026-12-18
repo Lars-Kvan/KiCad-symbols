@@ -2039,7 +2039,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "ASPI-4030S-100M-T"
+		(property "Datasheet" "https://abracon.com/Magnetics/power/ASPI-4030S.pdf"
 			(at 52.07 17.78 0)
 			(show_name no)
 			(do_not_autoplace no)
