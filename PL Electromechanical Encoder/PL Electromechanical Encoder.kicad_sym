@@ -43,7 +43,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://no.mouser.com/datasheet/3/40/1/pec16.pdf"
+		(property "Datasheet" "https://www.bourns.com/docs/Product-Datasheets/pec16.pdf"
 			(at 0 -12.7 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -54,7 +54,7 @@
 				)
 			)
 		)
-		(property "Description" "Encoders 15MM SHAFT w/switch"
+		(property "Description" "Bourns PEC16 24PPR 24-detent rotary encoder, 15mm flatted shaft, 5mm M9 bushing, w/ switch"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -487,7 +487,7 @@
 				)
 			)
 		)
-		(property "Description" "Rotary Encoder Mechanical 24 Quadrature (Incremental) Horizontal"
+		(property "Description" "Bourns PEC16 24PPR 24-detent rotary encoder, 20mm flatted shaft, 7mm M9 bushing, w/ switch"
 			(at 0 -15.24 0)
 			(show_name no)
 			(do_not_autoplace no)
