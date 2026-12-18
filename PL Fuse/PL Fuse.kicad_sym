@@ -149,8 +149,8 @@
 		)
 		(symbol "3557-2_Fuse_Holder_1_1"
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name ""
 					(effects
 						(font
@@ -167,8 +167,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name ""
 					(effects
 						(font

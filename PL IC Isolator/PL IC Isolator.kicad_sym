@@ -292,8 +292,8 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 16.51 270)
-				(length 2.54)
+				(at -5.08 17.78 270)
+				(length 3.81)
 				(name "Vcc1"
 					(effects
 						(font
@@ -310,8 +310,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 6.35 0)
-				(length 2.54)
+				(at -12.7 7.62 0)
+				(length 3.81)
 				(name "INA"
 					(effects
 						(font
@@ -328,8 +328,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 3.81 0)
-				(length 2.54)
+				(at -12.7 5.08 0)
+				(length 3.81)
 				(name "INB"
 					(effects
 						(font
@@ -346,8 +346,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 1.27 0)
-				(length 2.54)
+				(at -12.7 2.54 0)
+				(length 3.81)
 				(name "INC"
 					(effects
 						(font
@@ -364,8 +364,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 -1.27 0)
-				(length 2.54)
+				(at -12.7 0 0)
+				(length 3.81)
 				(name "IND"
 					(effects
 						(font
@@ -382,8 +382,8 @@
 				)
 			)
 			(pin output line
-				(at -11.43 -3.81 0)
-				(length 2.54)
+				(at -12.7 -2.54 0)
+				(length 3.81)
 				(name "OUTE"
 					(effects
 						(font
@@ -400,8 +400,8 @@
 				)
 			)
 			(pin output line
-				(at -11.43 -6.35 0)
-				(length 2.54)
+				(at -12.7 -5.08 0)
+				(length 3.81)
 				(name "OUTF"
 					(effects
 						(font
@@ -418,8 +418,8 @@
 				)
 			)
 			(pin power_in line
-				(at -5.08 -16.51 90)
-				(length 2.54)
+				(at -5.08 -15.24 90)
+				(length 1.27)
 				(name "GND1"
 					(effects
 						(font
@@ -436,8 +436,8 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 -16.51 90)
-				(length 2.54)
+				(at 5.08 -15.24 90)
+				(length 1.27)
 				(name "GND2"
 					(effects
 						(font
@@ -454,8 +454,8 @@
 				)
 			)
 			(pin input line
-				(at 11.43 -6.35 180)
-				(length 2.54)
+				(at 12.7 -5.08 180)
+				(length 3.81)
 				(name "INF"
 					(effects
 						(font
@@ -472,8 +472,8 @@
 				)
 			)
 			(pin input line
-				(at 11.43 -3.81 180)
-				(length 2.54)
+				(at 12.7 -2.54 180)
+				(length 3.81)
 				(name "INE"
 					(effects
 						(font
@@ -490,8 +490,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 -1.27 180)
-				(length 2.54)
+				(at 12.7 0 180)
+				(length 3.81)
 				(name "OUTD"
 					(effects
 						(font
@@ -508,8 +508,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 1.27 180)
-				(length 2.54)
+				(at 12.7 2.54 180)
+				(length 3.81)
 				(name "OUTC"
 					(effects
 						(font
@@ -526,8 +526,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 3.81 180)
-				(length 2.54)
+				(at 12.7 5.08 180)
+				(length 3.81)
 				(name "OUTB"
 					(effects
 						(font
@@ -544,8 +544,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 6.35 180)
-				(length 2.54)
+				(at 12.7 7.62 180)
+				(length 3.81)
 				(name "OUTA"
 					(effects
 						(font
@@ -562,8 +562,8 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 16.51 270)
-				(length 2.54)
+				(at 5.08 17.78 270)
+				(length 3.81)
 				(name "Vcc2"
 					(effects
 						(font

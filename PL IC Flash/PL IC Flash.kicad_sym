@@ -217,8 +217,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 11.43 270)
-				(length 2.54)
+				(at 0 12.7 270)
+				(length 3.81)
 				(name "VCC"
 					(effects
 						(font
@@ -235,8 +235,8 @@
 				)
 			)
 			(pin power_in line
-				(at 0 -13.97 90)
-				(length 2.54)
+				(at 0 -12.7 90)
+				(length 1.27)
 				(name "GND"
 					(effects
 						(font

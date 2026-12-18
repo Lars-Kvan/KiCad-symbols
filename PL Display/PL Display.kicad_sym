@@ -179,7 +179,7 @@
 		)
 		(symbol "128x64_HS96L03W2C03_1_1"
 			(pin power_in line
-				(at -1.27 -2.54 90)
+				(at -2.54 -2.54 90)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -197,7 +197,7 @@
 				)
 			)
 			(pin power_in line
-				(at -3.81 -2.54 90)
+				(at -5.08 -2.54 90)
 				(length 2.54)
 				(name "VCC"
 					(effects
@@ -215,7 +215,7 @@
 				)
 			)
 			(pin input line
-				(at 1.27 -2.54 90)
+				(at 2.54 -2.54 90)
 				(length 2.54)
 				(name "SCL"
 					(effects
@@ -233,7 +233,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 3.81 -2.54 90)
+				(at 5.08 -2.54 90)
 				(length 2.54)
 				(name "SDA"
 					(effects

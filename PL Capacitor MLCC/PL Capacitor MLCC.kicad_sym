@@ -178,8 +178,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
+				(at 0 -2.54 90)
+				(length 1.524)
 				(name ""
 					(effects
 						(font
@@ -326,8 +326,8 @@
 		)
 		(symbol "Capacitor_Template_1_1"
 			(pin passive line
-				(at 0 3.81 270)
-				(length 2.794)
+				(at 0 2.54 270)
+				(length 1.524)
 				(name ""
 					(effects
 						(font
@@ -344,8 +344,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 -3.81 90)
-				(length 2.794)
+				(at 0 -2.54 90)
+				(length 1.524)
 				(name ""
 					(effects
 						(font

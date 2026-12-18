@@ -1427,8 +1427,8 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name "1"
 					(effects
 						(font
@@ -1445,8 +1445,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name "2"
 					(effects
 						(font
@@ -1713,8 +1713,8 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name "1"
 					(effects
 						(font
@@ -1731,8 +1731,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name "2"
 					(effects
 						(font
@@ -2291,8 +2291,8 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name "1"
 					(effects
 						(font
@@ -2309,8 +2309,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name "2"
 					(effects
 						(font
@@ -2537,8 +2537,8 @@
 		)
 		(symbol "18uH_SRR1280-180M_1_1"
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name "1"
 					(effects
 						(font
@@ -2555,8 +2555,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name "2"
 					(effects
 						(font
@@ -3439,8 +3439,8 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name "1"
 					(effects
 						(font
@@ -3457,8 +3457,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name "2"
 					(effects
 						(font

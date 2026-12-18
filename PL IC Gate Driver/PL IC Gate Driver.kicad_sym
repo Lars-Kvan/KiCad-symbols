@@ -3903,8 +3903,8 @@
 				)
 			)
 			(pin output line
-				(at 36.83 7.62 180)
-				(length 2.54)
+				(at 38.1 7.62 180)
+				(length 3.81)
 				(name "BGN"
 					(effects
 						(font
@@ -3921,8 +3921,8 @@
 				)
 			)
 			(pin power_in line
-				(at 36.83 2.54 180)
-				(length 2.54)
+				(at 38.1 2.54 180)
+				(length 3.81)
 				(name "GND"
 					(effects
 						(font
@@ -3957,7 +3957,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 16.51 0)
+				(at -2.54 17.78 0)
 				(length 2.54)
 				(name "INB"
 					(effects
@@ -3975,8 +3975,8 @@
 				)
 			)
 			(pin output line
-				(at 36.83 10.16 180)
-				(length 2.54)
+				(at 38.1 10.16 180)
+				(length 3.81)
 				(name "BGP"
 					(effects
 						(font
@@ -3993,7 +3993,7 @@
 				)
 			)
 			(pin input line
-				(at -2.54 19.05 0)
+				(at -2.54 20.32 0)
 				(length 2.54)
 				(name "INT"
 					(effects
@@ -4011,8 +4011,8 @@
 				)
 			)
 			(pin input line
-				(at 36.83 20.32 180)
-				(length 2.54)
+				(at 38.1 20.32 180)
+				(length 3.81)
 				(name "SW"
 					(effects
 						(font
@@ -4047,8 +4047,8 @@
 				)
 			)
 			(pin input line
-				(at 36.83 25.4 180)
-				(length 2.54)
+				(at 38.1 25.4 180)
+				(length 3.81)
 				(name "TGN"
 					(effects
 						(font
@@ -4065,8 +4065,8 @@
 				)
 			)
 			(pin input line
-				(at 36.83 27.94 180)
-				(length 2.54)
+				(at 38.1 27.94 180)
+				(length 3.81)
 				(name "TGP"
 					(effects
 						(font
@@ -4083,8 +4083,8 @@
 				)
 			)
 			(pin input line
-				(at 36.83 33.02 180)
-				(length 2.54)
+				(at 38.1 33.02 180)
+				(length 3.81)
 				(name "BST"
 					(effects
 						(font
@@ -4101,8 +4101,8 @@
 				)
 			)
 			(pin input line
-				(at 36.83 17.78 180)
-				(length 2.54)
+				(at 38.1 17.78 180)
+				(length 3.81)
 				(name "SW"
 					(effects
 						(font
@@ -5676,8 +5676,8 @@
 				)
 			)
 			(pin power_in line
-				(at -13.97 11.43 0)
-				(length 2.54)
+				(at -15.24 12.7 0)
+				(length 3.81)
 				(name "V_{DD}"
 					(effects
 						(font
@@ -5694,8 +5694,8 @@
 				)
 			)
 			(pin output line
-				(at 13.97 11.43 180)
-				(length 2.54)
+				(at 15.24 12.7 180)
+				(length 3.81)
 				(name "HB"
 					(effects
 						(font
@@ -5712,8 +5712,8 @@
 				)
 			)
 			(pin output line
-				(at 13.97 6.35 180)
-				(length 2.54)
+				(at 15.24 7.62 180)
+				(length 3.81)
 				(name "HO"
 					(effects
 						(font
@@ -5730,8 +5730,8 @@
 				)
 			)
 			(pin power_in line
-				(at 13.97 1.27 180)
-				(length 2.54)
+				(at 15.24 2.54 180)
+				(length 3.81)
 				(name "HS"
 					(effects
 						(font
@@ -5748,8 +5748,8 @@
 				)
 			)
 			(pin input line
-				(at -13.97 6.35 0)
-				(length 2.54)
+				(at -15.24 7.62 0)
+				(length 3.81)
 				(name "HI"
 					(effects
 						(font
@@ -5766,8 +5766,8 @@
 				)
 			)
 			(pin input line
-				(at -13.97 -6.35 0)
-				(length 2.54)
+				(at -15.24 -5.08 0)
+				(length 3.81)
 				(name "LI"
 					(effects
 						(font
@@ -5784,8 +5784,8 @@
 				)
 			)
 			(pin power_in line
-				(at -13.97 -11.43 0)
-				(length 2.54)
+				(at -15.24 -10.16 0)
+				(length 3.81)
 				(name "GND"
 					(effects
 						(font
@@ -5802,8 +5802,8 @@
 				)
 			)
 			(pin output line
-				(at 13.97 -6.35 180)
-				(length 2.54)
+				(at 15.24 -5.08 180)
+				(length 3.81)
 				(name "LO"
 					(effects
 						(font

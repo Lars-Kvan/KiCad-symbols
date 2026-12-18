@@ -384,8 +384,8 @@
 		)
 		(symbol "SBRD10200_1_1"
 			(pin passive line
-				(at 3.81 0 180)
-				(length 2.54)
+				(at 2.54 0 180)
+				(length 1.27)
 				(name "A"
 					(effects
 						(font
@@ -402,8 +402,8 @@
 				)
 			)
 			(pin passive line
-				(at -3.81 0 0)
-				(length 2.54)
+				(at -2.54 0 0)
+				(length 1.27)
 				(name "K"
 					(effects
 						(font
@@ -420,8 +420,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 2.54)
+				(at 2.54 0 180)
+				(length 1.27)
 				(hide yes)
 				(name "A"
 					(effects
@@ -569,8 +569,8 @@
 		)
 		(symbol "Schottky_template_1_1"
 			(pin passive line
-				(at -3.81 0 0)
-				(length 2.54)
+				(at -2.54 0 0)
+				(length 1.27)
 				(name "K"
 					(effects
 						(font
@@ -587,8 +587,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 2.54)
+				(at 2.54 0 180)
+				(length 1.27)
 				(name "A"
 					(effects
 						(font

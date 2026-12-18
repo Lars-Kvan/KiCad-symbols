@@ -341,7 +341,7 @@
 		)
 		(symbol "8.192MHz_Y32258.192MNCCZ_1_1"
 			(pin power_in line
-				(at -7.62 3.81 0)
+				(at -7.62 2.54 0)
 				(length 2.54)
 				(name "VDD"
 					(effects
@@ -359,7 +359,7 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -3.81 0)
+				(at -7.62 -2.54 0)
 				(length 2.54)
 				(name "EN"
 					(effects
@@ -377,7 +377,7 @@
 				)
 			)
 			(pin output line
-				(at 7.62 3.81 180)
+				(at 7.62 2.54 180)
 				(length 2.54)
 				(name "OUT"
 					(effects
@@ -395,7 +395,7 @@
 				)
 			)
 			(pin power_in line
-				(at 7.62 -3.81 180)
+				(at 7.62 -2.54 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -771,8 +771,8 @@
 		)
 		(symbol "Template_Crystal_GND24_1_1"
 			(pin passive line
-				(at -3.81 0 0)
-				(length 1.27)
+				(at -2.54 0 0)
+				(length 0)
 				(name "1"
 					(effects
 						(font
@@ -825,8 +825,8 @@
 				)
 			)
 			(pin passive line
-				(at 3.81 0 180)
-				(length 1.27)
+				(at 2.54 0 180)
+				(length 0)
 				(name "3"
 					(effects
 						(font

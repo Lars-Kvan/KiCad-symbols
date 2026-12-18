@@ -103,8 +103,8 @@
 				)
 			)
 			(pin input line
-				(at 11.43 6.35 180)
-				(length 5.08)
+				(at 12.7 7.62 180)
+				(length 6.35)
 				(name "ADJ"
 					(effects
 						(font
@@ -121,8 +121,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 2.54 0)
-				(length 5.08)
+				(at -12.7 2.54 0)
+				(length 6.35)
 				(name "RT"
 					(effects
 						(font
@@ -139,8 +139,8 @@
 				)
 			)
 			(pin input line
-				(at 11.43 -5.08 180)
-				(length 5.08)
+				(at 12.7 -5.08 180)
+				(length 6.35)
 				(name "FB"
 					(effects
 						(font
@@ -157,8 +157,8 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -5.08 0)
-				(length 5.08)
+				(at -12.7 -5.08 0)
+				(length 6.35)
 				(name "GND"
 					(effects
 						(font
@@ -175,8 +175,8 @@
 				)
 			)
 			(pin input line
-				(at 11.43 2.54 180)
-				(length 5.08)
+				(at 12.7 2.54 180)
+				(length 6.35)
 				(name "ISEN"
 					(effects
 						(font
@@ -193,8 +193,8 @@
 				)
 			)
 			(pin output line
-				(at 11.43 -1.27 180)
-				(length 5.08)
+				(at 12.7 0 180)
+				(length 6.35)
 				(name "PGATE"
 					(effects
 						(font
@@ -211,8 +211,8 @@
 				)
 			)
 			(pin power_in line
-				(at 11.43 10.16 180)
-				(length 5.08)
+				(at 12.7 10.16 180)
+				(length 6.35)
 				(name "VCC"
 					(effects
 						(font
@@ -229,8 +229,8 @@
 				)
 			)
 			(pin input line
-				(at -11.43 10.16 0)
-				(length 5.08)
+				(at -12.7 10.16 0)
+				(length 6.35)
 				(name "VIN"
 					(effects
 						(font
@@ -247,8 +247,8 @@
 				)
 			)
 			(pin power_in line
-				(at -11.43 -1.27 0)
-				(length 5.08)
+				(at -12.7 0 0)
+				(length 6.35)
 				(name "EPAD"
 					(effects
 						(font
