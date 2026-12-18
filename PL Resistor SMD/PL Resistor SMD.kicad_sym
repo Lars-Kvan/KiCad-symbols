@@ -507,7 +507,25 @@
 			)
 		)
 		(embedded_fonts no)
-	)
+			(property "Rated Power" "0.1W"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Tolerance" "5%"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+)
 	(symbol "1.02K_0402"
 		(extends "Resistor_Template")
 		(property "Reference" "R"
@@ -36713,7 +36731,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.lcsc.com/product-detail/C520525.html"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -36735,7 +36753,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "±1%"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

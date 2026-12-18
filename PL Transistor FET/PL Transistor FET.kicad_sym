@@ -4653,7 +4653,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://transistordatabase.com/"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4664,7 +4664,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "P-Channel Power MOSFET 100V 20A PDFN-8L (3.3x3.3mm)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

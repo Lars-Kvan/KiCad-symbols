@@ -7647,7 +7647,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "1%"
+		(property "Tolerance" "±1%"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75715,7 +75715,7 @@
 				)
 			)
 		)
-		(property "Tolerance" "20%"
+		(property "Tolerance" "±20%"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -75760,7 +75760,16 @@
 			)
 		)
 		(embedded_fonts no)
-	)
+			(property "Dielectric" "X5R"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+)
 	(symbol "470nF_0805"
 		(extends "Capacitor_Template")
 		(property "Reference" "C"
@@ -101133,7 +101142,16 @@
 			)
 		)
 		(embedded_fonts no)
-	)
+			(property "Tolerance" "±0.25pF"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+)
 	(symbol "8.2pF_0805"
 		(extends "Capacitor_Template")
 		(property "Reference" "C"

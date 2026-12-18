@@ -113,6 +113,15 @@
 				)
 			)
 		)
+		(property "Rated Voltage" "N/A (bare terminal)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(symbol "7461383_Redcube_0_0"
 			(rectangle
 				(start -2.032 -1.27)

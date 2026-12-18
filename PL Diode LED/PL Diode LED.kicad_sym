@@ -1379,6 +1379,15 @@
 				)
 			)
 		)
+		(property "Rated Current" "2mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(symbol "WS2815C-2020-4P_0_0"
 			(text "RGB"
 				(at 2.286 -4.191 0)
@@ -2237,7 +2246,16 @@
 			)
 		)
 		(embedded_fonts no)
-	)
+			(property "Rated Current" "20mA"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+)
 	(symbol "Red_Green_0603"
 		(extends "LED_RG_Independent_Template")
 		(property "Reference" "D"

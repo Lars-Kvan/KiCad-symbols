@@ -3250,7 +3250,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.analog.com/en/products/lt8418.html"
 			(at -8.128 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3261,7 +3261,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "100V Half-Bridge GaN FET Driver, 4A/8A, WLCSP-12"
 			(at -8.128 -8.636 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3272,7 +3272,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "LT8418ACBZ-R7"
 			(at -6.096 -6.096 0)
 			(show_name no)
 			(do_not_autoplace no)
