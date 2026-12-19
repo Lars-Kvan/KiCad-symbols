@@ -32,7 +32,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "PL Package SOT:SOT-23-3"
 			(at 0 -5.08 0)
 			(show_name no)
 			(do_not_autoplace no)
