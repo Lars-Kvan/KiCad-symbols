@@ -1264,12 +1264,46 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U" (at -10.16 11.43 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "DAC80501ZDGSR" (at -10.16 -12.06 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-10_3x3mm_P0.5mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/dac80501.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "16-Bit 1-LSB INL Precision Voltage-Output DAC VSSOP-10" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "DAC80501ZDGSR" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Reference" "U"
+			(at -10.16 11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "DAC80501ZDGSR"
+			(at -10.16 -11.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-10_3x3mm_P0.5mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/dac80501.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "16-Bit 1-LSB INL Precision Voltage-Output DAC VSSOP-10"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "DAC80501ZDGSR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(symbol "DAC80501ZDGSR_0_1"
 			(rectangle
 				(start -10.16 10.16)
@@ -1280,64 +1314,106 @@
 		)
 		(symbol "DAC80501ZDGSR_1_1"
 			(pin power_in line
-				(at -12.70 7.62 0)
+				(at 0 12.7 270)
 				(length 2.54)
-				(name "VDD" (effects (font (size 1.27 1.27))))
-				(number "1" (effects (font (size 1.27 1.27))))
-			)
-			(pin bidirectional line
-				(at -12.70 5.08 0)
-				(length 2.54)
-				(name "VREFIO" (effects (font (size 1.27 1.27))))
-				(number "10" (effects (font (size 1.27 1.27))))
-			)
-			(pin input line
-				(at -12.70 2.54 0)
-				(length 2.54)
-				(name "SPI2C" (effects (font (size 1.27 1.27))))
-				(number "5" (effects (font (size 1.27 1.27))))
-			)
-			(pin input line
-				(at -12.70 0.00 0)
-				(length 2.54)
-				(name "SCLK/SCL" (effects (font (size 1.27 1.27))))
-				(number "6" (effects (font (size 1.27 1.27))))
-			)
-			(pin input line
-				(at -12.70 -2.54 0)
-				(length 2.54)
-				(name "~{SYNC}/A0" (effects (font (size 1.27 1.27))))
-				(number "7" (effects (font (size 1.27 1.27))))
-			)
-			(pin bidirectional line
-				(at -12.70 -5.08 0)
-				(length 2.54)
-				(name "SDIN/SDA" (effects (font (size 1.27 1.27))))
-				(number "8" (effects (font (size 1.27 1.27))))
-			)
-			(pin output line
-				(at 12.70 7.62 180)
-				(length 2.54)
-				(name "VOUT" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
+				(name "VDD"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "1"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin power_in line
-				(at 12.70 5.08 180)
+				(at 0 -12.7 90)
 				(length 2.54)
-				(name "AGND" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
+				(name "AGND"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "4"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 7.62 0)
+				(length 2.54)
+				(name "VREFIO"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "10"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin input line
+				(at -12.7 2.54 0)
+				(length 2.54)
+				(name "SPI2C"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "5"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin input line
+				(at -12.7 0 0)
+				(length 2.54)
+				(name "SCLK/SCL"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "6"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin input line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "~{SYNC}/A0"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "7"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin bidirectional line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "SDIN/SDA"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "8"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin output line
+				(at 12.7 2.54 180)
+				(length 2.54)
+				(name "VOUT"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "2"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin no_connect line
-				(at 12.70 2.54 180)
+				(at 2.54 -7.62 90)
 				(length 2.54)
-				(name "NC3" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
+				(hide yes)
+				(name "NC3"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "3"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin no_connect line
-				(at 12.70 0.00 180)
+				(at 5.08 -7.62 90)
 				(length 2.54)
-				(name "NC9" (effects (font (size 1.27 1.27))))
-				(number "9" (effects (font (size 1.27 1.27))))
+				(hide yes)
+				(name "NC9"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "9"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 		)
 		(embedded_fonts no)
@@ -1349,12 +1425,46 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U" (at -10.16 8.89 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Value" "AD5452YRMZ" (at -10.16 -9.53 0) (effects (font (size 1.27 1.27)) (justify left)))
-		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-8_3x3mm_P0.65mm" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5450_5451_5452_5453.pdf" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "Description" "12-Bit 50MHz High-BW Multiplying DAC (CR mode) MSOP-8" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
-		(property "MPN" "AD5452YRMZ" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
+		(property "Reference" "U"
+			(at -10.16 8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Value" "AD5452YRMZ"
+			(at -10.16 -8.89 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects (font (size 1.27 1.27)) (justify left))
+		)
+		(property "Footprint" "PL Package SSOP TSSOP MSOP:MSOP-8_3x3mm_P0.65mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "https://www.analog.com/media/en/technical-documentation/data-sheets/AD5450_5451_5452_5453.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "12-Bit 50MHz High-BW Multiplying DAC (CR mode) MSOP-8"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "MPN" "AD5452YRMZ"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
 		(symbol "AD5452YRMZ_0_1"
 			(rectangle
 				(start -10.16 7.62)
@@ -1364,53 +1474,85 @@
 			)
 		)
 		(symbol "AD5452YRMZ_1_1"
-			(pin input line
-				(at -12.70 5.08 0)
+			(pin power_in line
+				(at 0 10.16 270)
 				(length 2.54)
-				(name "VREF" (effects (font (size 1.27 1.27))))
-				(number "7" (effects (font (size 1.27 1.27))))
+				(name "VDD"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "6"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "2"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin input line
-				(at -12.70 2.54 0)
+				(at -12.7 5.08 0)
 				(length 2.54)
-				(name "SCLK" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
+				(name "VREF"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "7"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin input line
-				(at -12.70 0.00 0)
+				(at -12.7 0 0)
 				(length 2.54)
-				(name "SDIN" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
+				(name "SCLK"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "3"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin input line
-				(at -12.70 -2.54 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
-				(name "~{SYNC}" (effects (font (size 1.27 1.27))))
-				(number "5" (effects (font (size 1.27 1.27))))
+				(name "SDIN"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "4"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "~{SYNC}"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "5"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at 12.70 5.08 180)
+				(at 12.7 2.54 180)
 				(length 2.54)
-				(name "RFB" (effects (font (size 1.27 1.27))))
-				(number "8" (effects (font (size 1.27 1.27))))
+				(name "RFB"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "8"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin output line
-				(at 12.70 2.54 180)
+				(at 12.7 -2.54 180)
 				(length 2.54)
-				(name "IOUT1" (effects (font (size 1.27 1.27))))
-				(number "1" (effects (font (size 1.27 1.27))))
-			)
-			(pin power_in line
-				(at 12.70 0.00 180)
-				(length 2.54)
-				(name "VDD" (effects (font (size 1.27 1.27))))
-				(number "6" (effects (font (size 1.27 1.27))))
-			)
-			(pin power_in line
-				(at 12.70 -2.54 180)
-				(length 2.54)
-				(name "GND" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
+				(name "IOUT1"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "1"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 		)
 		(embedded_fonts no)
