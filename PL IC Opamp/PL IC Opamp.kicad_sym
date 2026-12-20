@@ -4152,7 +4152,7 @@
 		(embedded_fonts no)
 	)
 	(symbol "OPA189D"
-		(pin_names (offset 0.127))
+		(pin_names (offset 1.016) (hide yes))
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4200,12 +4200,77 @@
 		)
 		(symbol "OPA189D_0_1"
 			(polyline
-				(pts (xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08))
+				(pts (xy -5.08 6.35) (xy 7.62 0.00) (xy -5.08 -6.35) (xy -5.08 6.35))
 				(stroke (width 0.254) (type default))
 				(fill (type background))
 			)
+			(polyline
+				(pts (xy -4.06 2.54) (xy -2.54 2.54))
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -3.30 3.30) (xy -3.30 1.78))
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -4.06 -2.54) (xy -2.54 -2.54))
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
 		)
 		(symbol "OPA189D_1_1"
+			(pin input line
+				(at -7.62 2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "3"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin input line
+				(at -7.62 -2.54 0)
+				(length 2.54)
+				(name "~"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "2"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin output line
+				(at 10.16 0.00 180)
+				(length 2.54)
+				(name "~"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "6"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin power_in line
+				(at 0.00 7.62 270)
+				(length 3.81)
+				(name "~"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "7"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
+			(pin power_in line
+				(at 0.00 -7.62 90)
+				(length 3.81)
+				(name "~"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "4"
+					(effects (font (size 1.27 1.27)))
+				)
+			)
 			(pin no_connect line
 				(at -2.54 2.54 270)
 				(length 2.54)
@@ -4217,38 +4282,8 @@
 					(effects (font (size 1.27 1.27)))
 				)
 			)
-			(pin input line
-				(at -7.62 -2.54 0)
-				(length 2.54)
-				(name "-"
-					(effects (font (size 1.27 1.27)))
-				)
-				(number "2"
-					(effects (font (size 1.27 1.27)))
-				)
-			)
-			(pin input line
-				(at -7.62 2.54 0)
-				(length 2.54)
-				(name "+"
-					(effects (font (size 1.27 1.27)))
-				)
-				(number "3"
-					(effects (font (size 1.27 1.27)))
-				)
-			)
-			(pin power_in line
-				(at -2.54 -7.62 90)
-				(length 3.81)
-				(name "V-"
-					(effects (font (size 1.27 1.27)))
-				)
-				(number "4"
-					(effects (font (size 1.27 1.27)))
-				)
-			)
 			(pin no_connect line
-				(at 0 2.54 270)
+				(at 0.00 2.54 270)
 				(length 2.54)
 				(hide yes)
 				(name "NC"
@@ -4258,28 +4293,8 @@
 					(effects (font (size 1.27 1.27)))
 				)
 			)
-			(pin output line
-				(at 7.62 0 180)
-				(length 2.54)
-				(name ""
-					(effects (font (size 1.27 1.27)))
-				)
-				(number "6"
-					(effects (font (size 1.27 1.27)))
-				)
-			)
-			(pin power_in line
-				(at -2.54 7.62 270)
-				(length 3.81)
-				(name "V+"
-					(effects (font (size 1.27 1.27)))
-				)
-				(number "7"
-					(effects (font (size 1.27 1.27)))
-				)
-			)
 			(pin no_connect line
-				(at 0 -2.54 90)
+				(at 0.00 -2.54 90)
 				(length 2.54)
 				(hide yes)
 				(name "NC"

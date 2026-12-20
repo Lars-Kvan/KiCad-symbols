@@ -4315,7 +4315,7 @@
 		(embedded_fonts no)
 	)
 	(symbol "AD7175-2BRUZ"
-		(pin_names (offset 1.016))
+		(pin_names (offset 0.762))
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -4363,15 +4363,15 @@
 		)
 		(symbol "AD7175-2BRUZ_0_1"
 			(rectangle
-				(start -15.24 17.78)
-				(end 15.24 -17.78)
+				(start -20.32 17.78)
+				(end 20.32 -17.78)
 				(stroke (width 0.254) (type default))
 				(fill (type background))
 			)
 		)
 		(symbol "AD7175-2BRUZ_1_1"
 			(pin power_in line
-				(at -5.08 20.32 270)
+				(at -7.62 20.32 270)
 				(length 2.54)
 				(name "AVDD1"
 					(effects (font (size 1.27 1.27)))
@@ -4381,7 +4381,7 @@
 				)
 			)
 			(pin power_in line
-				(at 0 20.32 270)
+				(at 0.00 20.32 270)
 				(length 2.54)
 				(name "AVDD2"
 					(effects (font (size 1.27 1.27)))
@@ -4391,7 +4391,7 @@
 				)
 			)
 			(pin power_in line
-				(at 5.08 20.32 270)
+				(at 7.62 20.32 270)
 				(length 2.54)
 				(name "IOVDD"
 					(effects (font (size 1.27 1.27)))
@@ -4401,7 +4401,7 @@
 				)
 			)
 			(pin power_in line
-				(at -2.54 -20.32 90)
+				(at -5.08 -20.32 90)
 				(length 2.54)
 				(name "AVSS"
 					(effects (font (size 1.27 1.27)))
@@ -4411,7 +4411,7 @@
 				)
 			)
 			(pin power_in line
-				(at 2.54 -20.32 90)
+				(at 5.08 -20.32 90)
 				(length 2.54)
 				(name "DGND"
 					(effects (font (size 1.27 1.27)))
@@ -4421,7 +4421,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 15.24 0)
+				(at -22.86 15.24 0)
 				(length 2.54)
 				(name "AIN0"
 					(effects (font (size 1.27 1.27)))
@@ -4431,7 +4431,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 12.7 0)
+				(at -22.86 12.70 0)
 				(length 2.54)
 				(name "AIN1"
 					(effects (font (size 1.27 1.27)))
@@ -4441,7 +4441,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 10.16 0)
+				(at -22.86 10.16 0)
 				(length 2.54)
 				(name "AIN2"
 					(effects (font (size 1.27 1.27)))
@@ -4451,7 +4451,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 7.62 0)
+				(at -22.86 7.62 0)
 				(length 2.54)
 				(name "AIN3"
 					(effects (font (size 1.27 1.27)))
@@ -4461,7 +4461,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 5.08 0)
+				(at -22.86 5.08 0)
 				(length 2.54)
 				(name "AIN4"
 					(effects (font (size 1.27 1.27)))
@@ -4471,7 +4471,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 0 0)
+				(at -22.86 0.00 0)
 				(length 2.54)
 				(name "REF+"
 					(effects (font (size 1.27 1.27)))
@@ -4481,7 +4481,7 @@
 				)
 			)
 			(pin input line
-				(at -17.78 -2.54 0)
+				(at -22.86 -2.54 0)
 				(length 2.54)
 				(name "REF-"
 					(effects (font (size 1.27 1.27)))
@@ -4491,7 +4491,7 @@
 				)
 			)
 			(pin output line
-				(at -17.78 -5.08 0)
+				(at -22.86 -5.08 0)
 				(length 2.54)
 				(name "REFOUT"
 					(effects (font (size 1.27 1.27)))
@@ -4501,7 +4501,7 @@
 				)
 			)
 			(pin passive line
-				(at -17.78 -10.16 0)
+				(at -22.86 -10.16 0)
 				(length 2.54)
 				(name "REGCAPA"
 					(effects (font (size 1.27 1.27)))
@@ -4511,7 +4511,7 @@
 				)
 			)
 			(pin passive line
-				(at -17.78 -12.7 0)
+				(at -22.86 -12.70 0)
 				(length 2.54)
 				(name "REGCAPD"
 					(effects (font (size 1.27 1.27)))
@@ -4521,7 +4521,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 12.7 180)
+				(at 22.86 12.70 180)
 				(length 2.54)
 				(name "~{CS}"
 					(effects (font (size 1.27 1.27)))
@@ -4531,7 +4531,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 10.16 180)
+				(at 22.86 10.16 180)
 				(length 2.54)
 				(name "SCLK"
 					(effects (font (size 1.27 1.27)))
@@ -4541,7 +4541,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 7.62 180)
+				(at 22.86 7.62 180)
 				(length 2.54)
 				(name "DIN"
 					(effects (font (size 1.27 1.27)))
@@ -4551,7 +4551,7 @@
 				)
 			)
 			(pin output line
-				(at 17.78 5.08 180)
+				(at 22.86 5.08 180)
 				(length 2.54)
 				(name "DOUT/~{RDY}"
 					(effects (font (size 1.27 1.27)))
@@ -4561,7 +4561,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 2.54 180)
+				(at 22.86 2.54 180)
 				(length 2.54)
 				(name "~{SYNC}/ERR"
 					(effects (font (size 1.27 1.27)))
@@ -4571,7 +4571,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -2.54 180)
+				(at 22.86 -2.54 180)
 				(length 2.54)
 				(name "GPIO0"
 					(effects (font (size 1.27 1.27)))
@@ -4581,7 +4581,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -5.08 180)
+				(at 22.86 -5.08 180)
 				(length 2.54)
 				(name "GPIO1"
 					(effects (font (size 1.27 1.27)))
@@ -4591,7 +4591,7 @@
 				)
 			)
 			(pin input line
-				(at 17.78 -10.16 180)
+				(at 22.86 -10.16 180)
 				(length 2.54)
 				(name "XTAL1"
 					(effects (font (size 1.27 1.27)))
@@ -4601,7 +4601,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 17.78 -12.7 180)
+				(at 22.86 -12.70 180)
 				(length 2.54)
 				(name "XTAL2/CLKIO"
 					(effects (font (size 1.27 1.27)))

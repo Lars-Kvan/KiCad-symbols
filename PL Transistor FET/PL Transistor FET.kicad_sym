@@ -1722,6 +1722,7 @@
 		(embedded_fonts no)
 	)
 	(symbol "BSS138"
+		(pin_numbers (hide yes))
 		(pin_names
 			(offset 0)
 			(hide yes)
@@ -5282,6 +5283,7 @@
 		(embedded_fonts no)
 	)
 	(symbol "IRFP260N"
+		(pin_numbers (hide yes))
 		(pin_names
 			(offset 0)
 			(hide yes)
@@ -5629,6 +5631,7 @@
 		(embedded_fonts no)
 	)
 	(symbol "IRF610"
+		(pin_numbers (hide yes))
 		(pin_names
 			(offset 0)
 			(hide yes)

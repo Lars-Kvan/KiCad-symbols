@@ -1475,8 +1475,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 -5.08 90)
-				(length 0)
+				(at 0 -6.35 90)
+				(length 1.27)
 				(name "S"
 					(effects
 						(font
@@ -1493,8 +1493,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 7.62 270)
-				(length 2.54)
+				(at 0 6.35 270)
+				(length 1.27)
 				(name "D"
 					(effects
 						(font
@@ -1511,8 +1511,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 -5.08 90)
-				(length 0)
+				(at 0 -6.35 90)
+				(length 1.27)
 				(name "S"
 					(effects
 						(font
@@ -1529,8 +1529,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 7.62 270)
-				(length 2.54)
+				(at 0 6.35 270)
+				(length 1.27)
 				(name "D"
 					(effects
 						(font
@@ -1547,8 +1547,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 -5.08 90)
-				(length 0)
+				(at 0 -6.35 90)
+				(length 1.27)
 				(name "S"
 					(effects
 						(font
@@ -1565,8 +1565,8 @@
 				)
 			)
 			(pin passive line
-				(at 0 7.62 270)
-				(length 2.54)
+				(at 0 6.35 270)
+				(length 1.27)
 				(name "D"
 					(effects
 						(font

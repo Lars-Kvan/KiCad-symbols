@@ -106,8 +106,8 @@
 		)
 		(symbol "Resistor_Template_1_1"
 			(pin passive line
-				(at -2.54 0 0)
-				(length 0)
+				(at -3.81 0 0)
+				(length 1.27)
 				(name ""
 					(effects
 						(font
@@ -124,8 +124,8 @@
 				)
 			)
 			(pin passive line
-				(at 2.54 0 180)
-				(length 0)
+				(at 3.81 0 180)
+				(length 1.27)
 				(name ""
 					(effects
 						(font
@@ -309383,7 +309383,7 @@
 		(embedded_fonts no)
 	)
 	(symbol "LT5400BCMS8E-1"
-		(pin_names (offset 1.016))
+		(pin_names (offset 0.762))
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -309397,60 +309397,176 @@
 		(property "MPN" "LT5400BCMS8E-1#PBF" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))
 		(symbol "LT5400BCMS8E-1_0_1"
 			(rectangle
-				(start -7.62 7.62)
-				(end 7.62 -7.62)
+				(start -15.24 10.16)
+				(end 15.24 -10.16)
 				(stroke (width 0.254) (type default))
 				(fill (type background))
+			)
+			(polyline
+				(pts (xy -15.24 7.62) (xy -6.35 7.62) (xy -6.35 6.60))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -15.24 2.54) (xy -6.35 2.54) (xy -6.35 3.56))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start -7.24 6.60)
+				(end -5.46 3.56)
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
+			(text "R1 10k"
+				(at -2.54 5.08 0)
+				(effects (font (size 0.889 0.889)))
+			)
+			(polyline
+				(pts (xy -15.24 -2.54) (xy -6.35 -2.54) (xy -6.35 -3.56))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy -15.24 -7.62) (xy -6.35 -7.62) (xy -6.35 -6.60))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start -7.24 -3.56)
+				(end -5.46 -6.60)
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
+			(text "R3 10k"
+				(at -2.54 -5.08 0)
+				(effects (font (size 0.889 0.889)))
+			)
+			(polyline
+				(pts (xy 15.24 7.62) (xy 6.35 7.62) (xy 6.35 6.60))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 15.24 2.54) (xy 6.35 2.54) (xy 6.35 3.56))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start 5.46 6.60)
+				(end 7.24 3.56)
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
+			(text "R2 10k"
+				(at 2.54 5.08 0)
+				(effects (font (size 0.889 0.889)))
+			)
+			(polyline
+				(pts (xy 15.24 -2.54) (xy 6.35 -2.54) (xy 6.35 -3.56))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(polyline
+				(pts (xy 15.24 -7.62) (xy 6.35 -7.62) (xy 6.35 -6.60))
+				(stroke (width 0.1524) (type default))
+				(fill (type none))
+			)
+			(rectangle
+				(start 5.46 -3.56)
+				(end 7.24 -6.60)
+				(stroke (width 0.2032) (type default))
+				(fill (type none))
+			)
+			(text "R4 10k"
+				(at 2.54 -5.08 0)
+				(effects (font (size 0.889 0.889)))
+			)
+			(text "0.01%"
+				(at 0.00 0.00 0)
+				(effects (font (size 0.889 0.889) bold))
 			)
 		)
 		(symbol "LT5400BCMS8E-1_1_1"
 			(pin passive line
-				(at -10.16 5.08 0)
+				(at -17.78 7.62 0)
 				(length 2.54)
-				(name "R1A" (effects (font (size 1.27 1.27))))
-				(number "1" (effects (font (size 1.27 1.27))))
+				(name "R1A"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "1"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at -10.16 2.54 0)
+				(at -17.78 2.54 0)
 				(length 2.54)
-				(name "R1B" (effects (font (size 1.27 1.27))))
-				(number "2" (effects (font (size 1.27 1.27))))
+				(name "R1B"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "2"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at -10.16 0.00 0)
+				(at -17.78 -2.54 0)
 				(length 2.54)
-				(name "R3A" (effects (font (size 1.27 1.27))))
-				(number "3" (effects (font (size 1.27 1.27))))
+				(name "R3A"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "3"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at -10.16 -2.54 0)
+				(at -17.78 -7.62 0)
 				(length 2.54)
-				(name "R3B" (effects (font (size 1.27 1.27))))
-				(number "4" (effects (font (size 1.27 1.27))))
+				(name "R3B"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "4"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at 10.16 5.08 180)
+				(at 17.78 7.62 180)
 				(length 2.54)
-				(name "R2B" (effects (font (size 1.27 1.27))))
-				(number "8" (effects (font (size 1.27 1.27))))
+				(name "R2B"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "8"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at 10.16 2.54 180)
+				(at 17.78 2.54 180)
 				(length 2.54)
-				(name "R2A" (effects (font (size 1.27 1.27))))
-				(number "7" (effects (font (size 1.27 1.27))))
+				(name "R2A"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "7"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at 10.16 0.00 180)
+				(at 17.78 -2.54 180)
 				(length 2.54)
-				(name "R4B" (effects (font (size 1.27 1.27))))
-				(number "6" (effects (font (size 1.27 1.27))))
+				(name "R4B"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "6"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 			(pin passive line
-				(at 10.16 -2.54 180)
+				(at 17.78 -7.62 180)
 				(length 2.54)
-				(name "R4A" (effects (font (size 1.27 1.27))))
-				(number "5" (effects (font (size 1.27 1.27))))
+				(name "R4A"
+					(effects (font (size 1.27 1.27)))
+				)
+				(number "5"
+					(effects (font (size 1.27 1.27)))
+				)
 			)
 		)
 		(embedded_fonts no)
