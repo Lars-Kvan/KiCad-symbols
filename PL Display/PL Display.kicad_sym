@@ -430,4 +430,94 @@
 		)
 		(embedded_fonts no)
 	)
+	(symbol "480x320_ER-TFT035IPS-6"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files no)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "DS"
+			(at 0 15.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ER-TFT035IPS-6"
+			(at 0 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "PL Display:ER-TFT035IPS-6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.buydisplay.com/download/manual/ER-TFT035IPS-6_Datasheet.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "3.5in 320x480 IPS TFT LCD ILI9488 50-pin 0.5mm FPC (3.2V/120mA parallel BL)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "ER-TFT035IPS-6"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "EastRising / BuyDisplay"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "480x320_ER-TFT035IPS-6_0_1"
+			(rectangle (start -12.7 10.16) (end 12.7 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))
+			(rectangle (start -10.16 7.62) (end 10.16 -7.62) (stroke (width 0.1524) (type default)) (fill (type none)))
+			(text "3.5in IPS TFT" (at 0 2.54 0) (effects (font (size 1.27 1.27))))
+			(text "320x480 ILI9488" (at 0 0 0) (effects (font (size 1.016 1.016))))
+			(text "50-pin 0.5mm FPC" (at 0 -2.54 0) (effects (font (size 1.016 1.016))))
+		)
+		(embedded_fonts no)
+	)
 )
