@@ -887,7 +887,7 @@
 				)
 			)
 		)
-		(property "Description" "1A 85V 1 Pair Series Connection 1.25V@150mA 160mA SOT-323-3 Single Diodes RoHS"
+		(property "Description" "Do not use, take BAV199,215: this part is SOT-323-3 and does not fit the footprint SOT-23-3. 1A 85V 1 Pair Series Connection 1.25V@150mA 160mA Single Diodes RoHS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

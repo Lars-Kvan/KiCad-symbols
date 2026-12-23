@@ -495,7 +495,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC1G125BDCKR"
+		(property "Value" "SN74LVC1G125DCKR"
 			(at 7.62 -6.096 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -527,7 +527,7 @@
 				)
 			)
 		)
-		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS, SOT-23-5"
+		(property "Description" "Single Buffer Gate Tri-State, Low-Voltage CMOS, SC-70-5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -538,7 +538,18 @@
 				)
 			)
 		)
-		(property "MPN" "SN74LVC1G125BDCKR"
+		(property "MPN" "SN74LVC1G125DCKR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C7833"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

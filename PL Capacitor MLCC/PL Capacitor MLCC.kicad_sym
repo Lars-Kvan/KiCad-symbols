@@ -8793,6 +8793,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C527014"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Rated Voltage" "100V"
 			(at 2.54 -2.032 0)
 			(show_name no)
@@ -32717,6 +32728,17 @@
 				)
 			)
 		)
+		(property "LCSC Part #" "C52923"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "Rated Voltage" "25V"
 			(at 2.54 -2.032 0)
 			(show_name no)
@@ -32728,7 +32750,7 @@
 				(justify left)
 			)
 		)
-		(property "Dielectric" "https://www.lcsc.com/datasheet/C52923.pdf"
+		(property "Dielectric" "X5R"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32832,6 +32854,17 @@
 			)
 		)
 		(property "MPN" "CL10B105KP8NNNC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C95843"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32968,6 +33001,17 @@
 			)
 		)
 		(property "MPN" "CL21B105KBFNNNE"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C28323"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -73263,6 +73307,17 @@
 			)
 		)
 		(property "MPN" "CL21A475KBQNNNE"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part #" "C98192"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

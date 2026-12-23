@@ -897,7 +897,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PL Package Diode SMD:D_SOD-123F"
+		(property "Footprint" "PL Package Diode SMD:D_SOD-123"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
