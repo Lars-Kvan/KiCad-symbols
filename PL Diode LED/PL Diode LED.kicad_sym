@@ -2125,7 +2125,7 @@
 				)
 			)
 		)
-		(property "Description" "20mA 225mcd op View Mount 620nm~630nm Red 2.3V 50mW 0603 LED Indication - Discrete RoHS"
+		(property "Description" "20mA 80mcd~210mcd Top View Mount 615nm~630nm Red 1.9V~2.2V 50mW 0603 LED Indication - Discrete RoHS"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2157,7 +2157,7 @@
 				)
 			)
 		)
-		(property "Forward Voltage" "2.3V"
+		(property "Forward Voltage" "1.9V~2.2V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2190,7 +2190,7 @@
 				)
 			)
 		)
-		(property "Wavelength" "620nm-630nm"
+		(property "Wavelength" "615nm~630nm"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +2201,7 @@
 				)
 			)
 		)
-		(property "Luminous Intensity" "100–200 mcd"
+		(property "Luminous Intensity" "80mcd~210mcd"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

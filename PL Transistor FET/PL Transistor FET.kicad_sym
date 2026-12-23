@@ -1126,7 +1126,7 @@
 				)
 			)
 		)
-		(property "Drain-Source Voltage" "20V"
+		(property "Drain-Source Voltage" "100V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1136,7 +1136,7 @@
 				)
 			)
 		)
-		(property "Continuous Drain Current" "6.5A"
+		(property "Continuous Drain Current" "2A"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1146,7 +1146,7 @@
 				)
 			)
 		)
-		(property "On-Resistance" "20 mΩ (@ 4.5V)"
+		(property "On-Resistance" "310 mΩ (@ 4.5V) / 280 mΩ (@ 10V)"
 			(at -0.762 9.144 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6024,7 +6024,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.mouser.com/datasheet/3/70/1/Infineon_IPT015N10N5_DataSheet_v02_04_EN.pdf"
+		(property "Datasheet" "https://www.infineon.com/dgdl/Infineon-IPT015N10N5-DS-v02_01-EN.pdf?fileId=5546d4624a75e5f1014ac9f9f3b21ff5"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

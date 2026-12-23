@@ -812,7 +812,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "${PL}/symbols/PL IC Comparator/Datasheets/TLV3602DGKR.pdf"
+		(property "Datasheet" "https://ww1.microchip.com/downloads/en/DeviceDoc/MCP6561-1R-1U-2-4-1.8V-Low-Power-Push-Pull-Output-Comparator-DS20002139E.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

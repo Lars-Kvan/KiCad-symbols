@@ -42,7 +42,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/ADS131M02IPWR.pdf"
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ads131m02.pdf"
 			(at 7.62 -30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -711,7 +711,7 @@
 				(justify left)
 			)
 		)
-		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/ADS131M02IPWR.pdf"
+		(property "Datasheet" "${PL}/symbols/PL IC ADC/Datasheets/ADS131M04IPWR.pdf"
 			(at 7.62 -30.48 0)
 			(show_name no)
 			(do_not_autoplace no)
